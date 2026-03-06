@@ -1,0 +1,2 @@
+demo.py: 根据seed query扩展query，检索semantic scholar数据库，得到基本信息
+downloads_pdf.py：根据基本信息的开源pdf链接下载文件

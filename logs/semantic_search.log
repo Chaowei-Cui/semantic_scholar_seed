@@ -1,0 +1,1784 @@
+2026-02-02 14:08:37,165 - INFO - ============================================================
+2026-02-02 14:08:37,166 - INFO - REBCO Pinning Paper Search Pipeline
+2026-02-02 14:08:37,166 - INFO - ============================================================
+2026-02-02 14:08:37,166 - INFO - Seed Query: REBCO pinning
+2026-02-02 14:08:37,166 - INFO - Target Papers: 1000
+2026-02-02 14:08:37,166 - INFO - Year Range: 2000-2026
+2026-02-02 14:08:37,166 - INFO - ============================================================
+2026-02-02 14:08:37,166 - INFO - 
+[Step 1] Generating search queries...
+2026-02-02 14:08:37,167 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:08:37,440 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:08:42,885 - INFO - Generated 10 new queries
+2026-02-02 14:08:42,886 - INFO -   Query 1: artificial pinning centers REBCO coated conductors
+2026-02-02 14:08:42,886 - INFO -   Query 2: nanoparticle additions YBCO flux pinning enhancement
+2026-02-02 14:08:42,886 - INFO -   Query 3: GdBCO defect engineering critical current density
+2026-02-02 14:08:42,886 - INFO -   Query 4: SmBCO melt-texturing pinning force density
+2026-02-02 14:08:42,886 - INFO -   Query 5: REBCO coated conductor pinning landscape TEM characterization
+2026-02-02 14:08:42,886 - INFO -   Query 6: MOCVD REBCO films BaZrO3 nanorod pinning centers
+2026-02-02 14:08:42,887 - INFO -   Query 7: flux pinning mechanisms REBCO high-field magnets
+2026-02-02 14:08:42,887 - INFO -   Query 8: REBCO superconducting tapes pinning optimization for power cables
+2026-02-02 14:08:42,887 - INFO -   Query 9: irradiation-induced pinning centers REBCO superconductors
+2026-02-02 14:08:42,887 - INFO -   Query 10: REBCO fault current limiter pinning requirements
+2026-02-02 14:08:43,396 - INFO - Generating 9 new queries from seed: 'REBCO pinning'
+2026-02-02 14:08:43,463 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:08:49,916 - INFO - Generated 9 new queries
+2026-02-02 14:08:49,916 - INFO -   Query 1: REBCO vortex pinning anisotropy angular dependence transport measurements
+2026-02-02 14:08:49,916 - INFO -   Query 2: chemical solution deposition CSD REBCO films pinning center density optimization
+2026-02-02 14:08:49,916 - INFO -   Query 3: pulsed laser deposition PLD REBCO artificial pinning centers BaHfO3 nanorods
+2026-02-02 14:08:49,916 - INFO -   Query 4: REBCO superconducting coils persistent current mode pinning stability
+2026-02-02 14:08:49,916 - INFO -   Query 5: rare-earth mixing REBCO (RE = Y, Gd, Sm, Eu) pinning force scaling behavior
+2026-02-02 14:08:49,916 - INFO -   Query 6: REBCO coated conductor irradiation proton heavy-ion pinning enhancement
+2026-02-02 14:08:49,916 - INFO -   Query 7: critical current density Jc(B,θ,T) REBCO pinning landscape modeling
+2026-02-02 14:08:49,916 - INFO -   Query 8: REBCO superconducting fault current limiter AC loss pinning influence
+2026-02-02 14:08:49,916 - INFO -   Query 9: transmission electron microscopy TEM REBCO-BZO interface strain pinning correlation
+2026-02-02 14:08:50,424 - INFO - 
+Generated 20 queries:
+2026-02-02 14:08:50,424 - INFO -   1. REBCO pinning
+2026-02-02 14:08:50,424 - INFO -   2. artificial pinning centers REBCO coated conductors
+2026-02-02 14:08:50,424 - INFO -   3. nanoparticle additions YBCO flux pinning enhancement
+2026-02-02 14:08:50,424 - INFO -   4. GdBCO defect engineering critical current density
+2026-02-02 14:08:50,424 - INFO -   5. SmBCO melt-texturing pinning force density
+2026-02-02 14:08:50,424 - INFO -   6. REBCO coated conductor pinning landscape TEM characterization
+2026-02-02 14:08:50,424 - INFO -   7. MOCVD REBCO films BaZrO3 nanorod pinning centers
+2026-02-02 14:08:50,424 - INFO -   8. flux pinning mechanisms REBCO high-field magnets
+2026-02-02 14:08:50,425 - INFO -   9. REBCO superconducting tapes pinning optimization for power cables
+2026-02-02 14:08:50,425 - INFO -   10. irradiation-induced pinning centers REBCO superconductors
+2026-02-02 14:08:50,425 - INFO -   11. REBCO fault current limiter pinning requirements
+2026-02-02 14:08:50,425 - INFO -   12. REBCO vortex pinning anisotropy angular dependence transport measurements
+2026-02-02 14:08:50,425 - INFO -   13. chemical solution deposition CSD REBCO films pinning center density optimization
+2026-02-02 14:08:50,425 - INFO -   14. pulsed laser deposition PLD REBCO artificial pinning centers BaHfO3 nanorods
+2026-02-02 14:08:50,425 - INFO -   15. REBCO superconducting coils persistent current mode pinning stability
+2026-02-02 14:08:50,425 - INFO -   16. rare-earth mixing REBCO (RE = Y, Gd, Sm, Eu) pinning force scaling behavior
+2026-02-02 14:08:50,425 - INFO -   17. REBCO coated conductor irradiation proton heavy-ion pinning enhancement
+2026-02-02 14:08:50,425 - INFO -   18. critical current density Jc(B,θ,T) REBCO pinning landscape modeling
+2026-02-02 14:08:50,425 - INFO -   19. REBCO superconducting fault current limiter AC loss pinning influence
+2026-02-02 14:08:50,425 - INFO -   20. transmission electron microscopy TEM REBCO-BZO interface strain pinning correlation
+2026-02-02 14:08:50,425 - INFO - 
+[Step 2] Crawling papers from Semantic Scholar...
+2026-02-02 14:08:50,426 - INFO - All results saved to: results/REBCO_pinning.jsonl
+2026-02-02 14:08:50,426 - INFO - Starting crawl with 20 queries
+2026-02-02 14:08:50,426 - INFO - Target: 1000 unique papers
+2026-02-02 14:08:50,426 - INFO - Output file: D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
+2026-02-02 14:08:50,426 - INFO - 
+[Query 1/20] Processing: 'REBCO pinning'
+2026-02-02 14:08:50,426 - INFO - Searching for: 'REBCO pinning'
+2026-02-02 14:08:50,426 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:08:52,626 - INFO -   [Page 1] Fetched 100 papers, +100 new unique (total unique: 100, available: 44488)
+2026-02-02 14:08:57,452 - INFO -   [Page 2] Fetched 100 papers, +100 new unique (total unique: 200, available: 44488)
+2026-02-02 14:09:03,260 - INFO -   [Page 3] Fetched 100 papers, +98 new unique (total unique: 298, available: 44487)
+2026-02-02 14:09:08,828 - INFO -   [Page 4] Fetched 100 papers, +100 new unique (total unique: 398, available: 44487)
+2026-02-02 14:09:13,751 - INFO -   [Page 5] Fetched 100 papers, +100 new unique (total unique: 498, available: 44488)
+2026-02-02 14:09:18,675 - INFO -   [Page 6] Fetched 100 papers, +100 new unique (total unique: 598, available: 44488)
+2026-02-02 14:09:24,315 - INFO -   [Page 7] Fetched 100 papers, +98 new unique (total unique: 696, available: 44487)
+2026-02-02 14:09:29,708 - INFO -   [Page 8] Fetched 100 papers, +100 new unique (total unique: 796, available: 44487)
+2026-02-02 14:09:35,136 - INFO -   [Page 9] Fetched 100 papers, +92 new unique (total unique: 888, available: 44488)
+2026-02-02 14:09:42,646 - INFO -   [Page 10] Fetched 100 papers, +100 new unique (total unique: 988, available: 44488)
+2026-02-02 14:09:42,647 - INFO -   Query complete: fetched 1000 papers, 988 new unique added
+2026-02-02 14:09:42,648 - INFO -   Total unique papers so far: 988
+2026-02-02 14:09:44,653 - INFO - 
+[Query 2/20] Processing: 'artificial pinning centers REBCO coated conductors'
+2026-02-02 14:09:44,653 - INFO - Searching for: 'artificial pinning centers REBCO coated conductors'
+2026-02-02 14:09:44,653 - INFO -   Max papers: 112 (100 per request)
+2026-02-02 14:09:50,652 - INFO -   [Page 1] Fetched 69 papers, +29 new unique (total unique: 1017, available: 69)
+2026-02-02 14:09:50,652 - INFO -   Query complete: fetched 69 papers, 29 new unique added
+2026-02-02 14:09:50,653 - INFO -   Total unique papers so far: 1017
+2026-02-02 14:09:52,662 - INFO - Reached target count of 1000 papers
+2026-02-02 14:09:52,662 - INFO - 
+Crawl complete: 1017 unique papers saved to D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
+2026-02-02 14:11:17,348 - INFO - ============================================================
+2026-02-02 14:11:17,349 - INFO - REBCO Pinning Paper Search Pipeline
+2026-02-02 14:11:17,349 - INFO - ============================================================
+2026-02-02 14:11:17,349 - INFO - Seed Query: REBCO pinning
+2026-02-02 14:11:17,349 - INFO - Target Papers: 20000
+2026-02-02 14:11:17,349 - INFO - Year Range: 2000-2026
+2026-02-02 14:11:17,349 - INFO - ============================================================
+2026-02-02 14:11:17,349 - INFO - 
+[Step 1] Generating search queries...
+2026-02-02 14:11:17,349 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:17,643 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:11:22,999 - INFO - Generated 10 new queries
+2026-02-02 14:11:22,999 - INFO -   Query 1: artificial pinning centers REBCO coated conductors
+2026-02-02 14:11:22,999 - INFO -   Query 2: nanoparticle additions YBCO flux pinning enhancement
+2026-02-02 14:11:22,999 - INFO -   Query 3: GdBCO pinning centers transmission electron microscopy characterization
+2026-02-02 14:11:22,999 - INFO -   Query 4: melt-textured SmBCO flux pinning defect engineering
+2026-02-02 14:11:22,999 - INFO -   Query 5: REBCO coated conductor pinning optimization for high-field magnets
+2026-02-02 14:11:22,999 - INFO -   Query 6: MOCVD REBCO films pinning force density measurements
+2026-02-02 14:11:23,000 - INFO -   Query 7: irradiation-induced pinning centers REBCO superconductors
+2026-02-02 14:11:23,000 - INFO -   Query 8: REBCO superconducting tapes pinning landscape analysis
+2026-02-02 14:11:23,000 - INFO -   Query 9: pinning mechanism in MOD-processed REBCO thin films
+2026-02-02 14:11:23,000 - INFO -   Query 10: REBCO fault current limiter applications flux pinning requirements
+2026-02-02 14:11:23,515 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:23,580 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:11:30,325 - INFO - Generated 10 new queries
+2026-02-02 14:11:30,326 - INFO -   Query 1: REBCO flux pinning temperature dependence critical current density
+2026-02-02 14:11:30,326 - INFO -   Query 2: YBCO coated conductors BaZrO3 nanoparticle pinning optimization
+2026-02-02 14:11:30,326 - INFO -   Query 3: PLD-grown REBCO films columnar defect pinning from heavy ion irradiation
+2026-02-02 14:11:30,326 - INFO -   Query 4: GdBCO superconducting tapes pinning force scaling behavior high magnetic fields
+2026-02-02 14:11:30,326 - INFO -   Query 5: MOD-processed SmBCO thick films pinning center distribution STEM-EELS analysis
+2026-02-02 14:11:30,326 - INFO -   Query 6: REBCO superconducting coils for MRI magnets flux pinning requirements at 4.2K
+2026-02-02 14:11:30,326 - INFO -   Query 7: MOCVD YBCO films with BaHfO3 artificial pinning centers vortex dynamics
+2026-02-02 14:11:30,326 - INFO -   Query 8: REBCO coated conductors for fusion magnets pinning landscape design
+2026-02-02 14:11:30,326 - INFO -   Query 9: Transmission electron microscopy of nanoparticle pinning centers in MOCVD REBCO
+2026-02-02 14:11:30,326 - INFO -   Query 10: Flux pinning enhancement in REBCO through rare-earth site mixing (Y/Gd/Sm)
+2026-02-02 14:11:30,839 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:30,901 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:11:38,296 - INFO - Generated 10 new queries
+2026-02-02 14:11:38,297 - INFO -   Query 1: REBCO vortex pinning anisotropy angular dependence critical current density
+2026-02-02 14:11:38,297 - INFO -   Query 2: Chemical solution deposition REBCO films with mixed rare-earth (Y+Sm) pinning enhancement
+2026-02-02 14:11:38,297 - INFO -   Query 3: Flux pinning in REBCO coated conductors for high-energy physics detector magnets
+2026-02-02 14:11:38,297 - INFO -   Query 4: Pulsed laser deposition of REBCO with BaSnO3 artificial pinning centers microstructure analysis
+2026-02-02 14:11:38,297 - INFO -   Query 5: REBCO superconducting cables for accelerator magnets pinning force optimization at 20K
+2026-02-02 14:11:38,297 - INFO -   Query 6: Electron backscatter diffraction analysis of grain boundary pinning in melt-textured REBCO
+2026-02-02 14:11:38,297 - INFO -   Query 7: REBCO thick films via inkjet printing with controlled defect density for enhanced pinning
+2026-02-02 14:11:38,297 - INFO -   Query 8: Flux pinning in REBCO for superconducting magnetic energy storage (SMES) applications
+2026-02-02 14:11:38,297 - INFO -   Query 9: Atomic layer deposition of REBCO with HfO2 nanoparticle pinning centers transport properties
+2026-02-02 14:11:38,298 - INFO -   Query 10: REBCO pinning landscape modification through substrate surface engineering and strain effects
+2026-02-02 14:11:38,800 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:38,867 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:11:47,665 - INFO - Generated 10 new queries
+2026-02-02 14:11:47,665 - INFO -   Query 1: Flux pinning in REBCO coated conductors with BaTiO3 nanoparticle additions via chemical solution deposition
+2026-02-02 14:11:47,665 - INFO -   Query 2: Angular dependence of critical current density in MOCVD-grown (Y,Gd)BCO films with BaZrO3 artificial pinning centers
+2026-02-02 14:11:47,665 - INFO -   Query 3: Transmission electron microscopy analysis of self-assembled nanorod pinning centers in PLD-deposited SmBCO thin films
+2026-02-02 14:11:47,665 - INFO -   Query 4: Flux pinning enhancement in REBCO through substrate-induced strain engineering for high-field magnet applications
+2026-02-02 14:11:47,665 - INFO -   Query 5: Vortex dynamics and pinning force scaling in melt-textured (Nd,Eu,Gd)BCO bulk superconductors at cryogenic temperatures
+2026-02-02 14:11:47,665 - INFO -   Query 6: Electron irradiation effects on flux pinning in MOD-processed YBCO coated conductors for accelerator magnets
+2026-02-02 14:11:47,666 - INFO -   Query 7: Microstructural characterization of BaHfO3 artificial pinning centers in MOCVD REBCO films using scanning transmission electron microscopy
+2026-02-02 14:11:47,666 - INFO -   Query 8: Flux pinning optimization in REBCO superconducting tapes for high-temperature superconducting fault current limiters
+2026-02-02 14:11:47,666 - INFO -   Query 9: Comparative study of pinning mechanisms in PLD-grown YBCO versus GdBCO thin films with columnar defects
+2026-02-02 14:11:47,666 - INFO -   Query 10: In-situ magnetization measurements of flux pinning in REBCO coated conductors under varying strain conditions for power cable applications
+2026-02-02 14:11:48,178 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:48,244 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:11:57,333 - INFO - Generated 10 new queries
+2026-02-02 14:11:57,333 - INFO -   Query 1: Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation deposition
+2026-02-02 14:11:57,334 - INFO -   Query 2: Pinning force density analysis in (Y,Sm)BCO superconducting films grown by hybrid liquid phase epitaxy
+2026-02-02 14:11:57,334 - INFO -   Query 3: In-situ strain effects on flux pinning in REBCO tapes for high-field accelerator magnets at 4.2 K
+2026-02-02 14:11:57,334 - INFO -   Query 4: Atomic-scale characterization of stacking fault pinning centers in PLD-grown GdBCO using aberration-corrected STEM
+2026-02-02 14:11:57,334 - INFO -   Query 5: Flux pinning enhancement in REBCO through dual artificial pinning centers: BaHfO₃ nanoparticles and BaSnO₃ nanorods
+2026-02-02 14:11:57,334 - INFO -   Query 6: Vortex glass-liquid transition and pinning landscape in MOD-processed REBCO films for superconducting power cables
+2026-02-02 14:11:57,334 - INFO -   Query 7: Pinning mechanism in REBCO coated conductors with BaTiO₃ perovskite nanoparticles via inkjet printing deposition
+2026-02-02 14:11:57,334 - INFO -   Query 8: Angular-dependent critical current density in (Nd,Eu,Gd)BCO bulk superconductors with controlled porosity for enhanced pinning
+2026-02-02 14:11:57,334 - INFO -   Query 9: Flux pinning optimization in REBCO tapes for high-temperature superconducting motors using artificial pinning centers
+2026-02-02 14:11:57,334 - INFO -   Query 10: Microstructural evolution and pinning behavior in REBCO films grown on ion-beam assisted deposition (IBAD) substrates
+2026-02-02 14:11:57,836 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:11:57,903 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:12:07,216 - INFO - Generated 10 new queries
+2026-02-02 14:12:07,216 - INFO -   Query 1: Flux pinning in REBCO coated conductors with BaCeO₃ artificial pinning centers via reactive co-evaporation
+2026-02-02 14:12:07,216 - INFO -   Query 2: Pinning force scaling in (Y,Sm)BCO bulk superconductors with controlled secondary phase inclusions for cryogenic applications
+2026-02-02 14:12:07,216 - INFO -   Query 3: In-situ synchrotron X-ray diffraction analysis of strain effects on flux pinning in MOCVD-grown REBCO tapes
+2026-02-02 14:12:07,217 - INFO -   Query 4: Flux pinning enhancement in REBCO through substrate surface nanopatterning for high-field magnet applications
+2026-02-02 14:12:07,217 - INFO -   Query 5: Vortex dynamics and pinning in PLD-deposited (Y,Gd)BCO thin films with BaZrO₃-BaSnO₃ hybrid pinning centers
+2026-02-02 14:12:07,217 - INFO -   Query 6: Microstructural characterization of stacking fault pinning in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy
+2026-02-02 14:12:07,217 - INFO -   Query 7: Flux pinning optimization in REBCO superconducting wires for high-temperature superconducting generators using artificial pinning centers
+2026-02-02 14:12:07,217 - INFO -   Query 8: Angular dependence of critical current density in MOD-processed REBCO films with BaHfO₃ nanorods for power cable applications
+2026-02-02 14:12:07,217 - INFO -   Query 9: Pinning mechanism in REBCO coated conductors grown on rolling-assisted biaxially textured substrates (RABiTS) with surface modifications
+2026-02-02 14:12:07,217 - INFO -   Query 10: Flux pinning in REBCO for superconducting magnetic levitation applications: defect engineering and vortex dynamics analysis
+2026-02-02 14:12:07,725 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:12:07,812 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:12:16,837 - INFO - Generated 2 new queries
+2026-02-02 14:12:16,837 - INFO -   Query 1: Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation for high-field magnet applications
+2026-02-02 14:12:16,837 - INFO -   Query 2: Microstructural analysis of stacking fault pinning centers in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy
+2026-02-02 14:12:17,339 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:12:17,413 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:12:26,488 - INFO - Generated 0 new queries
+2026-02-02 14:12:26,489 - WARNING - No new queries generated, stopping
+2026-02-02 14:12:26,489 - INFO - 
+Generated 63 queries:
+2026-02-02 14:12:26,489 - INFO -   1. REBCO pinning
+2026-02-02 14:12:26,489 - INFO -   2. artificial pinning centers REBCO coated conductors
+2026-02-02 14:12:26,489 - INFO -   3. nanoparticle additions YBCO flux pinning enhancement
+2026-02-02 14:12:26,489 - INFO -   4. GdBCO pinning centers transmission electron microscopy characterization
+2026-02-02 14:12:26,489 - INFO -   5. melt-textured SmBCO flux pinning defect engineering
+2026-02-02 14:12:26,489 - INFO -   6. REBCO coated conductor pinning optimization for high-field magnets
+2026-02-02 14:12:26,489 - INFO -   7. MOCVD REBCO films pinning force density measurements
+2026-02-02 14:12:26,489 - INFO -   8. irradiation-induced pinning centers REBCO superconductors
+2026-02-02 14:12:26,489 - INFO -   9. REBCO superconducting tapes pinning landscape analysis
+2026-02-02 14:12:26,489 - INFO -   10. pinning mechanism in MOD-processed REBCO thin films
+2026-02-02 14:12:26,489 - INFO -   11. REBCO fault current limiter applications flux pinning requirements
+2026-02-02 14:12:26,490 - INFO -   12. REBCO flux pinning temperature dependence critical current density
+2026-02-02 14:12:26,490 - INFO -   13. YBCO coated conductors BaZrO3 nanoparticle pinning optimization
+2026-02-02 14:12:26,490 - INFO -   14. PLD-grown REBCO films columnar defect pinning from heavy ion irradiation
+2026-02-02 14:12:26,490 - INFO -   15. GdBCO superconducting tapes pinning force scaling behavior high magnetic fields
+2026-02-02 14:12:26,490 - INFO -   16. MOD-processed SmBCO thick films pinning center distribution STEM-EELS analysis
+2026-02-02 14:12:26,490 - INFO -   17. REBCO superconducting coils for MRI magnets flux pinning requirements at 4.2K
+2026-02-02 14:12:26,490 - INFO -   18. MOCVD YBCO films with BaHfO3 artificial pinning centers vortex dynamics
+2026-02-02 14:12:26,490 - INFO -   19. REBCO coated conductors for fusion magnets pinning landscape design
+2026-02-02 14:12:26,490 - INFO -   20. Transmission electron microscopy of nanoparticle pinning centers in MOCVD REBCO
+2026-02-02 14:12:26,490 - INFO -   21. Flux pinning enhancement in REBCO through rare-earth site mixing (Y/Gd/Sm)
+2026-02-02 14:12:26,490 - INFO -   22. REBCO vortex pinning anisotropy angular dependence critical current density
+2026-02-02 14:12:26,490 - INFO -   23. Chemical solution deposition REBCO films with mixed rare-earth (Y+Sm) pinning enhancement
+2026-02-02 14:12:26,490 - INFO -   24. Flux pinning in REBCO coated conductors for high-energy physics detector magnets
+2026-02-02 14:12:26,490 - INFO -   25. Pulsed laser deposition of REBCO with BaSnO3 artificial pinning centers microstructure analysis
+2026-02-02 14:12:26,491 - INFO -   26. REBCO superconducting cables for accelerator magnets pinning force optimization at 20K
+2026-02-02 14:12:26,491 - INFO -   27. Electron backscatter diffraction analysis of grain boundary pinning in melt-textured REBCO
+2026-02-02 14:12:26,491 - INFO -   28. REBCO thick films via inkjet printing with controlled defect density for enhanced pinning
+2026-02-02 14:12:26,491 - INFO -   29. Flux pinning in REBCO for superconducting magnetic energy storage (SMES) applications
+2026-02-02 14:12:26,491 - INFO -   30. Atomic layer deposition of REBCO with HfO2 nanoparticle pinning centers transport properties
+2026-02-02 14:12:26,491 - INFO -   31. REBCO pinning landscape modification through substrate surface engineering and strain effects
+2026-02-02 14:12:26,491 - INFO -   32. Flux pinning in REBCO coated conductors with BaTiO3 nanoparticle additions via chemical solution deposition
+2026-02-02 14:12:26,491 - INFO -   33. Angular dependence of critical current density in MOCVD-grown (Y,Gd)BCO films with BaZrO3 artificial pinning centers
+2026-02-02 14:12:26,491 - INFO -   34. Transmission electron microscopy analysis of self-assembled nanorod pinning centers in PLD-deposited SmBCO thin films
+2026-02-02 14:12:26,491 - INFO -   35. Flux pinning enhancement in REBCO through substrate-induced strain engineering for high-field magnet applications
+2026-02-02 14:12:26,491 - INFO -   36. Vortex dynamics and pinning force scaling in melt-textured (Nd,Eu,Gd)BCO bulk superconductors at cryogenic temperatures
+2026-02-02 14:12:26,492 - INFO -   37. Electron irradiation effects on flux pinning in MOD-processed YBCO coated conductors for accelerator magnets
+2026-02-02 14:12:26,492 - INFO -   38. Microstructural characterization of BaHfO3 artificial pinning centers in MOCVD REBCO films using scanning transmission electron microscopy
+2026-02-02 14:12:26,492 - INFO -   39. Flux pinning optimization in REBCO superconducting tapes for high-temperature superconducting fault current limiters
+2026-02-02 14:12:26,492 - INFO -   40. Comparative study of pinning mechanisms in PLD-grown YBCO versus GdBCO thin films with columnar defects
+2026-02-02 14:12:26,492 - INFO -   41. In-situ magnetization measurements of flux pinning in REBCO coated conductors under varying strain conditions for power cable applications
+2026-02-02 14:12:26,492 - INFO -   42. Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation deposition
+2026-02-02 14:12:26,492 - INFO -   43. Pinning force density analysis in (Y,Sm)BCO superconducting films grown by hybrid liquid phase epitaxy
+2026-02-02 14:12:26,492 - INFO -   44. In-situ strain effects on flux pinning in REBCO tapes for high-field accelerator magnets at 4.2 K
+2026-02-02 14:12:26,493 - INFO -   45. Atomic-scale characterization of stacking fault pinning centers in PLD-grown GdBCO using aberration-corrected STEM
+2026-02-02 14:12:26,493 - INFO -   46. Flux pinning enhancement in REBCO through dual artificial pinning centers: BaHfO₃ nanoparticles and BaSnO₃ nanorods
+2026-02-02 14:12:26,493 - INFO -   47. Vortex glass-liquid transition and pinning landscape in MOD-processed REBCO films for superconducting power cables
+2026-02-02 14:12:26,493 - INFO -   48. Pinning mechanism in REBCO coated conductors with BaTiO₃ perovskite nanoparticles via inkjet printing deposition
+2026-02-02 14:12:26,493 - INFO -   49. Angular-dependent critical current density in (Nd,Eu,Gd)BCO bulk superconductors with controlled porosity for enhanced pinning
+2026-02-02 14:12:26,493 - INFO -   50. Flux pinning optimization in REBCO tapes for high-temperature superconducting motors using artificial pinning centers
+2026-02-02 14:12:26,493 - INFO -   51. Microstructural evolution and pinning behavior in REBCO films grown on ion-beam assisted deposition (IBAD) substrates
+2026-02-02 14:12:26,493 - INFO -   52. Flux pinning in REBCO coated conductors with BaCeO₃ artificial pinning centers via reactive co-evaporation
+2026-02-02 14:12:26,493 - INFO -   53. Pinning force scaling in (Y,Sm)BCO bulk superconductors with controlled secondary phase inclusions for cryogenic applications
+2026-02-02 14:12:26,493 - INFO -   54. In-situ synchrotron X-ray diffraction analysis of strain effects on flux pinning in MOCVD-grown REBCO tapes
+2026-02-02 14:12:26,493 - INFO -   55. Flux pinning enhancement in REBCO through substrate surface nanopatterning for high-field magnet applications
+2026-02-02 14:12:26,493 - INFO -   56. Vortex dynamics and pinning in PLD-deposited (Y,Gd)BCO thin films with BaZrO₃-BaSnO₃ hybrid pinning centers
+2026-02-02 14:12:26,494 - INFO -   57. Microstructural characterization of stacking fault pinning in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy
+2026-02-02 14:12:26,494 - INFO -   58. Flux pinning optimization in REBCO superconducting wires for high-temperature superconducting generators using artificial pinning centers
+2026-02-02 14:12:26,494 - INFO -   59. Angular dependence of critical current density in MOD-processed REBCO films with BaHfO₃ nanorods for power cable applications
+2026-02-02 14:12:26,494 - INFO -   60. Pinning mechanism in REBCO coated conductors grown on rolling-assisted biaxially textured substrates (RABiTS) with surface modifications
+2026-02-02 14:12:26,494 - INFO -   61. Flux pinning in REBCO for superconducting magnetic levitation applications: defect engineering and vortex dynamics analysis
+2026-02-02 14:12:26,494 - INFO -   62. Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation for high-field magnet applications
+2026-02-02 14:12:26,494 - INFO -   63. Microstructural analysis of stacking fault pinning centers in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy
+2026-02-02 14:12:26,494 - INFO - 
+[Step 2] Crawling papers from Semantic Scholar...
+2026-02-02 14:12:26,494 - INFO - All results saved to: results/REBCO_pinning.jsonl
+2026-02-02 14:12:26,495 - INFO - Starting crawl with 63 queries
+2026-02-02 14:12:26,495 - INFO - Target: 20000 unique papers
+2026-02-02 14:12:26,495 - INFO - Output file: D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
+2026-02-02 14:12:26,495 - INFO - 
+[Query 1/63] Processing: 'REBCO pinning'
+2026-02-02 14:12:26,495 - INFO - Searching for: 'REBCO pinning'
+2026-02-02 14:12:26,495 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:12:29,304 - INFO -   [Page 1] Fetched 100 papers, +100 new unique (total unique: 100, available: 44490)
+2026-02-02 14:12:33,889 - INFO -   [Page 2] Fetched 100 papers, +97 new unique (total unique: 197, available: 44487)
+2026-02-02 14:12:38,198 - INFO -   [Page 3] Fetched 100 papers, +100 new unique (total unique: 297, available: 44487)
+2026-02-02 14:12:42,772 - INFO -   [Page 4] Fetched 100 papers, +99 new unique (total unique: 396, available: 44489)
+2026-02-02 14:12:47,265 - INFO -   [Page 5] Fetched 100 papers, +100 new unique (total unique: 496, available: 44490)
+2026-02-02 14:12:51,776 - INFO -   [Page 6] Fetched 100 papers, +94 new unique (total unique: 590, available: 44489)
+2026-02-02 14:12:56,615 - INFO -   [Page 7] Fetched 100 papers, +100 new unique (total unique: 690, available: 44490)
+2026-02-02 14:13:01,865 - INFO -   [Page 8] Fetched 100 papers, +98 new unique (total unique: 788, available: 44489)
+2026-02-02 14:13:06,511 - INFO -   [Page 9] Fetched 100 papers, +100 new unique (total unique: 888, available: 44489)
+2026-02-02 14:13:10,966 - INFO -   [Page 10] Fetched 100 papers, +92 new unique (total unique: 980, available: 44488)
+2026-02-02 14:13:10,966 - INFO -   Query complete: fetched 1000 papers, 980 new unique added
+2026-02-02 14:13:10,967 - INFO -   Total unique papers so far: 980
+2026-02-02 14:13:12,977 - INFO - 
+[Query 2/63] Processing: 'artificial pinning centers REBCO coated conductors'
+2026-02-02 14:13:12,977 - INFO - Searching for: 'artificial pinning centers REBCO coated conductors'
+2026-02-02 14:13:12,977 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:15,260 - INFO -   [Page 1] Fetched 69 papers, +29 new unique (total unique: 1009, available: 69)
+2026-02-02 14:13:15,260 - INFO -   Query complete: fetched 69 papers, 29 new unique added
+2026-02-02 14:13:15,261 - INFO -   Total unique papers so far: 1009
+2026-02-02 14:13:17,269 - INFO - 
+[Query 3/63] Processing: 'nanoparticle additions YBCO flux pinning enhancement'
+2026-02-02 14:13:17,269 - INFO - Searching for: 'nanoparticle additions YBCO flux pinning enhancement'
+2026-02-02 14:13:17,269 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:19,614 - INFO -   [Page 1] Fetched 100 papers, +83 new unique (total unique: 1092, available: 288)
+2026-02-02 14:13:23,285 - INFO -   [Page 2] Fetched 100 papers, +97 new unique (total unique: 1189, available: 288)
+2026-02-02 14:13:28,086 - INFO -   [Page 3] Fetched 88 papers, +85 new unique (total unique: 1274, available: 288)
+2026-02-02 14:13:28,086 - INFO -   Query complete: fetched 288 papers, 265 new unique added
+2026-02-02 14:13:28,087 - INFO -   Total unique papers so far: 1274
+2026-02-02 14:13:30,103 - INFO - 
+[Query 4/63] Processing: 'GdBCO pinning centers transmission electron microscopy characterization'
+2026-02-02 14:13:30,103 - INFO - Searching for: 'GdBCO pinning centers transmission electron microscopy characterization'
+2026-02-02 14:13:30,103 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:32,828 - INFO -   [Page 1] Fetched 100 papers, +98 new unique (total unique: 1372, available: 322)
+2026-02-02 14:13:37,278 - INFO -   [Page 2] Fetched 100 papers, +96 new unique (total unique: 1468, available: 322)
+2026-02-02 14:13:41,566 - INFO -   [Page 3] Fetched 100 papers, +98 new unique (total unique: 1566, available: 322)
+2026-02-02 14:13:45,430 - INFO -   [Page 4] Fetched 22 papers, +22 new unique (total unique: 1588, available: 322)
+2026-02-02 14:13:45,430 - INFO -   Query complete: fetched 322 papers, 314 new unique added
+2026-02-02 14:13:45,432 - INFO -   Total unique papers so far: 1588
+2026-02-02 14:13:47,436 - INFO - 
+[Query 5/63] Processing: 'melt-textured SmBCO flux pinning defect engineering'
+2026-02-02 14:13:47,436 - INFO - Searching for: 'melt-textured SmBCO flux pinning defect engineering'
+2026-02-02 14:13:47,436 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:48,697 - INFO -   [Page 1] Fetched 5 papers, +1 new unique (total unique: 1589, available: 5)
+2026-02-02 14:13:48,697 - INFO -   Query complete: fetched 5 papers, 1 new unique added
+2026-02-02 14:13:48,699 - INFO -   Total unique papers so far: 1589
+2026-02-02 14:13:50,711 - INFO - 
+[Query 6/63] Processing: 'REBCO coated conductor pinning optimization for high-field magnets'
+2026-02-02 14:13:50,711 - INFO - Searching for: 'REBCO coated conductor pinning optimization for high-field magnets'
+2026-02-02 14:13:50,712 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:52,175 - INFO -   [Page 1] Fetched 15 papers, +1 new unique (total unique: 1590, available: 15)
+2026-02-02 14:13:52,175 - INFO -   Query complete: fetched 15 papers, 1 new unique added
+2026-02-02 14:13:52,176 - INFO -   Total unique papers so far: 1590
+2026-02-02 14:13:54,178 - INFO - 
+[Query 7/63] Processing: 'MOCVD REBCO films pinning force density measurements'
+2026-02-02 14:13:54,178 - INFO - Searching for: 'MOCVD REBCO films pinning force density measurements'
+2026-02-02 14:13:54,179 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:13:55,867 - INFO -   [Page 1] Fetched 33 papers, +18 new unique (total unique: 1608, available: 33)
+2026-02-02 14:13:55,867 - INFO -   Query complete: fetched 33 papers, 18 new unique added
+2026-02-02 14:13:55,868 - INFO -   Total unique papers so far: 1608
+2026-02-02 14:13:57,882 - INFO - 
+[Query 8/63] Processing: 'irradiation-induced pinning centers REBCO superconductors'
+2026-02-02 14:13:57,882 - INFO - Searching for: 'irradiation-induced pinning centers REBCO superconductors'
+2026-02-02 14:13:57,882 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:00,956 - INFO -   [Page 1] Fetched 100 papers, +68 new unique (total unique: 1676, available: 107)
+2026-02-02 14:14:04,753 - INFO -   [Page 2] Fetched 7 papers, +7 new unique (total unique: 1683, available: 107)
+2026-02-02 14:14:04,753 - INFO -   Query complete: fetched 107 papers, 75 new unique added
+2026-02-02 14:14:04,754 - INFO -   Total unique papers so far: 1683
+2026-02-02 14:14:06,756 - INFO - 
+[Query 9/63] Processing: 'REBCO superconducting tapes pinning landscape analysis'
+2026-02-02 14:14:06,756 - INFO - Searching for: 'REBCO superconducting tapes pinning landscape analysis'
+2026-02-02 14:14:06,756 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:09,816 - INFO -   [Page 1] Fetched 72 papers, +32 new unique (total unique: 1715, available: 72)
+2026-02-02 14:14:09,816 - INFO -   Query complete: fetched 72 papers, 32 new unique added
+2026-02-02 14:14:09,817 - INFO -   Total unique papers so far: 1715
+2026-02-02 14:14:11,826 - INFO - 
+[Query 10/63] Processing: 'pinning mechanism in MOD-processed REBCO thin films'
+2026-02-02 14:14:11,826 - INFO - Searching for: 'pinning mechanism in MOD-processed REBCO thin films'
+2026-02-02 14:14:11,826 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:13,733 - INFO -   [Page 1] Fetched 1 papers, +0 new unique (total unique: 1715, available: 1)
+2026-02-02 14:14:13,733 - INFO -   Query complete: fetched 1 papers, 0 new unique added
+2026-02-02 14:14:13,734 - INFO -   Total unique papers so far: 1715
+2026-02-02 14:14:15,743 - INFO - 
+[Query 11/63] Processing: 'REBCO fault current limiter applications flux pinning requirements'
+2026-02-02 14:14:15,743 - INFO - Searching for: 'REBCO fault current limiter applications flux pinning requirements'
+2026-02-02 14:14:15,743 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:18,014 - INFO -   [Page 1] Fetched 11 papers, +2 new unique (total unique: 1717, available: 11)
+2026-02-02 14:14:18,014 - INFO -   Query complete: fetched 11 papers, 2 new unique added
+2026-02-02 14:14:18,015 - INFO -   Total unique papers so far: 1717
+2026-02-02 14:14:20,017 - INFO - 
+[Query 12/63] Processing: 'REBCO flux pinning temperature dependence critical current density'
+2026-02-02 14:14:20,017 - INFO - Searching for: 'REBCO flux pinning temperature dependence critical current density'
+2026-02-02 14:14:20,017 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:23,506 - INFO -   [Page 1] Fetched 100 papers, +51 new unique (total unique: 1768, available: 388)
+2026-02-02 14:14:29,662 - INFO -   [Page 2] Fetched 100 papers, +62 new unique (total unique: 1830, available: 388)
+2026-02-02 14:14:35,907 - INFO -   [Page 3] Fetched 100 papers, +75 new unique (total unique: 1905, available: 388)
+2026-02-02 14:14:40,539 - INFO -   [Page 4] Fetched 88 papers, +69 new unique (total unique: 1974, available: 388)
+2026-02-02 14:14:40,539 - INFO -   Query complete: fetched 388 papers, 257 new unique added
+2026-02-02 14:14:40,539 - INFO -   Total unique papers so far: 1974
+2026-02-02 14:14:42,544 - INFO - 
+[Query 13/63] Processing: 'YBCO coated conductors BaZrO3 nanoparticle pinning optimization'
+2026-02-02 14:14:42,544 - INFO - Searching for: 'YBCO coated conductors BaZrO3 nanoparticle pinning optimization'
+2026-02-02 14:14:42,544 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:44,498 - INFO -   [Page 1] Fetched 18 papers, +2 new unique (total unique: 1976, available: 18)
+2026-02-02 14:14:44,499 - INFO -   Query complete: fetched 18 papers, 2 new unique added
+2026-02-02 14:14:44,500 - INFO -   Total unique papers so far: 1976
+2026-02-02 14:14:46,510 - INFO - 
+[Query 14/63] Processing: 'PLD-grown REBCO films columnar defect pinning from heavy ion irradiation'
+2026-02-02 14:14:46,510 - INFO - Searching for: 'PLD-grown REBCO films columnar defect pinning from heavy ion irradiation'
+2026-02-02 14:14:46,511 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:48,080 - INFO -   [Page 1] Fetched 1 papers, +0 new unique (total unique: 1976, available: 1)
+2026-02-02 14:14:48,081 - INFO -   Query complete: fetched 1 papers, 0 new unique added
+2026-02-02 14:14:48,082 - INFO -   Total unique papers so far: 1976
+2026-02-02 14:14:50,084 - INFO - 
+[Query 15/63] Processing: 'GdBCO superconducting tapes pinning force scaling behavior high magnetic fields'
+2026-02-02 14:14:50,084 - INFO - Searching for: 'GdBCO superconducting tapes pinning force scaling behavior high magnetic fields'
+2026-02-02 14:14:50,085 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:52,231 - INFO -   [Page 1] Fetched 9 papers, +2 new unique (total unique: 1978, available: 9)
+2026-02-02 14:14:52,231 - INFO -   Query complete: fetched 9 papers, 2 new unique added
+2026-02-02 14:14:52,232 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:14:54,236 - INFO - 
+[Query 16/63] Processing: 'MOD-processed SmBCO thick films pinning center distribution STEM-EELS analysis'
+2026-02-02 14:14:54,236 - INFO - Searching for: 'MOD-processed SmBCO thick films pinning center distribution STEM-EELS analysis'
+2026-02-02 14:14:54,236 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:55,921 - INFO -   No more papers available
+2026-02-02 14:14:55,921 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:14:55,923 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:14:57,938 - INFO - 
+[Query 17/63] Processing: 'REBCO superconducting coils for MRI magnets flux pinning requirements at 4.2K'
+2026-02-02 14:14:57,938 - INFO - Searching for: 'REBCO superconducting coils for MRI magnets flux pinning requirements at 4.2K'
+2026-02-02 14:14:57,938 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:14:59,944 - INFO -   No more papers available
+2026-02-02 14:14:59,944 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:14:59,945 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:15:01,947 - INFO - 
+[Query 18/63] Processing: 'MOCVD YBCO films with BaHfO3 artificial pinning centers vortex dynamics'
+2026-02-02 14:15:01,947 - INFO - Searching for: 'MOCVD YBCO films with BaHfO3 artificial pinning centers vortex dynamics'
+2026-02-02 14:15:01,947 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:03,765 - INFO -   No more papers available
+2026-02-02 14:15:03,765 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:03,766 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:15:05,767 - INFO - 
+[Query 19/63] Processing: 'REBCO coated conductors for fusion magnets pinning landscape design'
+2026-02-02 14:15:05,767 - INFO - Searching for: 'REBCO coated conductors for fusion magnets pinning landscape design'
+2026-02-02 14:15:05,768 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:07,344 - INFO -   [Page 1] Fetched 4 papers, +0 new unique (total unique: 1978, available: 4)
+2026-02-02 14:15:07,344 - INFO -   Query complete: fetched 4 papers, 0 new unique added
+2026-02-02 14:15:07,345 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:15:09,354 - INFO - 
+[Query 20/63] Processing: 'Transmission electron microscopy of nanoparticle pinning centers in MOCVD REBCO'
+2026-02-02 14:15:09,354 - INFO - Searching for: 'Transmission electron microscopy of nanoparticle pinning centers in MOCVD REBCO'
+2026-02-02 14:15:09,354 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:11,127 - INFO -   No more papers available
+2026-02-02 14:15:11,127 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:11,128 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:15:13,135 - INFO - 
+[Query 21/63] Processing: 'Flux pinning enhancement in REBCO through rare-earth site mixing (Y/Gd/Sm)'
+2026-02-02 14:15:13,135 - INFO - Searching for: 'Flux pinning enhancement in REBCO through rare-earth site mixing (Y/Gd/Sm)'
+2026-02-02 14:15:13,135 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:14,632 - INFO -   No more papers available
+2026-02-02 14:15:14,632 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:14,633 - INFO -   Total unique papers so far: 1978
+2026-02-02 14:15:16,634 - INFO - 
+[Query 22/63] Processing: 'REBCO vortex pinning anisotropy angular dependence critical current density'
+2026-02-02 14:15:16,634 - INFO - Searching for: 'REBCO vortex pinning anisotropy angular dependence critical current density'
+2026-02-02 14:15:16,634 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:19,615 - INFO -   [Page 1] Fetched 41 papers, +7 new unique (total unique: 1985, available: 41)
+2026-02-02 14:15:19,616 - INFO -   Query complete: fetched 41 papers, 7 new unique added
+2026-02-02 14:15:19,617 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:21,628 - INFO - 
+[Query 23/63] Processing: 'Chemical solution deposition REBCO films with mixed rare-earth (Y+Sm) pinning enhancement'
+2026-02-02 14:15:21,628 - INFO - Searching for: 'Chemical solution deposition REBCO films with mixed rare-earth (Y+Sm) pinning enhancement'
+2026-02-02 14:15:21,628 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:23,618 - INFO -   [Page 1] Fetched 1 papers, +0 new unique (total unique: 1985, available: 1)
+2026-02-02 14:15:23,618 - INFO -   Query complete: fetched 1 papers, 0 new unique added
+2026-02-02 14:15:23,619 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:25,634 - INFO - 
+[Query 24/63] Processing: 'Flux pinning in REBCO coated conductors for high-energy physics detector magnets'
+2026-02-02 14:15:25,634 - INFO - Searching for: 'Flux pinning in REBCO coated conductors for high-energy physics detector magnets'
+2026-02-02 14:15:25,634 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:27,172 - INFO -   [Page 1] Fetched 1 papers, +0 new unique (total unique: 1985, available: 1)
+2026-02-02 14:15:27,172 - INFO -   Query complete: fetched 1 papers, 0 new unique added
+2026-02-02 14:15:27,173 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:29,174 - INFO - 
+[Query 25/63] Processing: 'Pulsed laser deposition of REBCO with BaSnO3 artificial pinning centers microstructure analysis'
+2026-02-02 14:15:29,174 - INFO - Searching for: 'Pulsed laser deposition of REBCO with BaSnO3 artificial pinning centers microstructure analysis'
+2026-02-02 14:15:29,175 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:30,929 - INFO -   No more papers available
+2026-02-02 14:15:30,930 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:30,930 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:32,931 - INFO - 
+[Query 26/63] Processing: 'REBCO superconducting cables for accelerator magnets pinning force optimization at 20K'
+2026-02-02 14:15:32,931 - INFO - Searching for: 'REBCO superconducting cables for accelerator magnets pinning force optimization at 20K'
+2026-02-02 14:15:32,932 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:34,184 - INFO -   No more papers available
+2026-02-02 14:15:34,184 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:34,185 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:36,194 - INFO - 
+[Query 27/63] Processing: 'Electron backscatter diffraction analysis of grain boundary pinning in melt-textured REBCO'
+2026-02-02 14:15:36,194 - INFO - Searching for: 'Electron backscatter diffraction analysis of grain boundary pinning in melt-textured REBCO'
+2026-02-02 14:15:36,194 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:37,522 - INFO -   No more papers available
+2026-02-02 14:15:37,523 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:37,524 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:39,535 - INFO - 
+[Query 28/63] Processing: 'REBCO thick films via inkjet printing with controlled defect density for enhanced pinning'
+2026-02-02 14:15:39,535 - INFO - Searching for: 'REBCO thick films via inkjet printing with controlled defect density for enhanced pinning'
+2026-02-02 14:15:39,535 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:44,851 - INFO -   No more papers available
+2026-02-02 14:15:44,852 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:44,853 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:46,864 - INFO - 
+[Query 29/63] Processing: 'Flux pinning in REBCO for superconducting magnetic energy storage (SMES) applications'
+2026-02-02 14:15:46,864 - INFO - Searching for: 'Flux pinning in REBCO for superconducting magnetic energy storage (SMES) applications'
+2026-02-02 14:15:46,865 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:50,256 - INFO -   No more papers available
+2026-02-02 14:15:50,256 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:50,257 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:52,262 - INFO - 
+[Query 30/63] Processing: 'Atomic layer deposition of REBCO with HfO2 nanoparticle pinning centers transport properties'
+2026-02-02 14:15:52,263 - INFO - Searching for: 'Atomic layer deposition of REBCO with HfO2 nanoparticle pinning centers transport properties'
+2026-02-02 14:15:52,263 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:53,765 - INFO -   No more papers available
+2026-02-02 14:15:53,765 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:53,766 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:55,769 - INFO - 
+[Query 31/63] Processing: 'REBCO pinning landscape modification through substrate surface engineering and strain effects'
+2026-02-02 14:15:55,769 - INFO - Searching for: 'REBCO pinning landscape modification through substrate surface engineering and strain effects'
+2026-02-02 14:15:55,769 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:15:57,645 - INFO -   No more papers available
+2026-02-02 14:15:57,646 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:15:57,647 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:15:59,658 - INFO - 
+[Query 32/63] Processing: 'Flux pinning in REBCO coated conductors with BaTiO3 nanoparticle additions via chemical solution deposition'
+2026-02-02 14:15:59,658 - INFO - Searching for: 'Flux pinning in REBCO coated conductors with BaTiO3 nanoparticle additions via chemical solution deposition'
+2026-02-02 14:15:59,658 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:02,670 - INFO -   No more papers available
+2026-02-02 14:16:02,670 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:02,671 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:04,681 - INFO - 
+[Query 33/63] Processing: 'Angular dependence of critical current density in MOCVD-grown (Y,Gd)BCO films with BaZrO3 artificial pinning centers'
+2026-02-02 14:16:04,681 - INFO - Searching for: 'Angular dependence of critical current density in MOCVD-grown (Y,Gd)BCO films with BaZrO3 artificial pinning centers'
+2026-02-02 14:16:04,681 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:06,383 - INFO -   No more papers available
+2026-02-02 14:16:06,384 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:06,385 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:08,396 - INFO - 
+[Query 34/63] Processing: 'Transmission electron microscopy analysis of self-assembled nanorod pinning centers in PLD-deposited SmBCO thin films'
+2026-02-02 14:16:08,396 - INFO - Searching for: 'Transmission electron microscopy analysis of self-assembled nanorod pinning centers in PLD-deposited SmBCO thin films'
+2026-02-02 14:16:08,396 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:09,682 - INFO -   No more papers available
+2026-02-02 14:16:09,682 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:09,683 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:11,692 - INFO - 
+[Query 35/63] Processing: 'Flux pinning enhancement in REBCO through substrate-induced strain engineering for high-field magnet applications'
+2026-02-02 14:16:11,692 - INFO - Searching for: 'Flux pinning enhancement in REBCO through substrate-induced strain engineering for high-field magnet applications'
+2026-02-02 14:16:11,693 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:13,139 - INFO -   No more papers available
+2026-02-02 14:16:13,139 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:13,140 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:15,143 - INFO - 
+[Query 36/63] Processing: 'Vortex dynamics and pinning force scaling in melt-textured (Nd,Eu,Gd)BCO bulk superconductors at cryogenic temperatures'
+2026-02-02 14:16:15,143 - INFO - Searching for: 'Vortex dynamics and pinning force scaling in melt-textured (Nd,Eu,Gd)BCO bulk superconductors at cryogenic temperatures'
+2026-02-02 14:16:15,143 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:16,867 - INFO -   No more papers available
+2026-02-02 14:16:16,867 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:16,868 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:18,873 - INFO - 
+[Query 37/63] Processing: 'Electron irradiation effects on flux pinning in MOD-processed YBCO coated conductors for accelerator magnets'
+2026-02-02 14:16:18,873 - INFO - Searching for: 'Electron irradiation effects on flux pinning in MOD-processed YBCO coated conductors for accelerator magnets'
+2026-02-02 14:16:18,873 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:19,847 - INFO -   No more papers available
+2026-02-02 14:16:19,848 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:19,848 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:21,857 - INFO - 
+[Query 38/63] Processing: 'Microstructural characterization of BaHfO3 artificial pinning centers in MOCVD REBCO films using scanning transmission electron microscopy'
+2026-02-02 14:16:21,857 - INFO - Searching for: 'Microstructural characterization of BaHfO3 artificial pinning centers in MOCVD REBCO films using scanning transmission electron microscopy'
+2026-02-02 14:16:21,858 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:22,937 - INFO -   No more papers available
+2026-02-02 14:16:22,937 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:22,938 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:24,947 - INFO - 
+[Query 39/63] Processing: 'Flux pinning optimization in REBCO superconducting tapes for high-temperature superconducting fault current limiters'
+2026-02-02 14:16:24,947 - INFO - Searching for: 'Flux pinning optimization in REBCO superconducting tapes for high-temperature superconducting fault current limiters'
+2026-02-02 14:16:24,947 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:26,090 - INFO -   [Page 1] Fetched 1 papers, +0 new unique (total unique: 1985, available: 1)
+2026-02-02 14:16:26,091 - INFO -   Query complete: fetched 1 papers, 0 new unique added
+2026-02-02 14:16:26,092 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:28,100 - INFO - 
+[Query 40/63] Processing: 'Comparative study of pinning mechanisms in PLD-grown YBCO versus GdBCO thin films with columnar defects'
+2026-02-02 14:16:28,100 - INFO - Searching for: 'Comparative study of pinning mechanisms in PLD-grown YBCO versus GdBCO thin films with columnar defects'
+2026-02-02 14:16:28,101 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:28,844 - INFO -   No more papers available
+2026-02-02 14:16:28,844 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:28,845 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:30,850 - INFO - 
+[Query 41/63] Processing: 'In-situ magnetization measurements of flux pinning in REBCO coated conductors under varying strain conditions for power cable applications'
+2026-02-02 14:16:30,850 - INFO - Searching for: 'In-situ magnetization measurements of flux pinning in REBCO coated conductors under varying strain conditions for power cable applications'
+2026-02-02 14:16:30,850 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:32,019 - INFO -   No more papers available
+2026-02-02 14:16:32,019 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:32,021 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:34,035 - INFO - 
+[Query 42/63] Processing: 'Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation deposition'
+2026-02-02 14:16:34,036 - INFO - Searching for: 'Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation deposition'
+2026-02-02 14:16:34,036 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:35,356 - INFO -   No more papers available
+2026-02-02 14:16:35,356 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:35,357 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:37,363 - INFO - 
+[Query 43/63] Processing: 'Pinning force density analysis in (Y,Sm)BCO superconducting films grown by hybrid liquid phase epitaxy'
+2026-02-02 14:16:37,363 - INFO - Searching for: 'Pinning force density analysis in (Y,Sm)BCO superconducting films grown by hybrid liquid phase epitaxy'
+2026-02-02 14:16:37,363 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:38,866 - INFO -   No more papers available
+2026-02-02 14:16:38,866 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:38,867 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:40,868 - INFO - 
+[Query 44/63] Processing: 'In-situ strain effects on flux pinning in REBCO tapes for high-field accelerator magnets at 4.2 K'
+2026-02-02 14:16:40,868 - INFO - Searching for: 'In-situ strain effects on flux pinning in REBCO tapes for high-field accelerator magnets at 4.2 K'
+2026-02-02 14:16:40,868 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:42,353 - INFO -   No more papers available
+2026-02-02 14:16:42,353 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:42,354 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:44,369 - INFO - 
+[Query 45/63] Processing: 'Atomic-scale characterization of stacking fault pinning centers in PLD-grown GdBCO using aberration-corrected STEM'
+2026-02-02 14:16:44,369 - INFO - Searching for: 'Atomic-scale characterization of stacking fault pinning centers in PLD-grown GdBCO using aberration-corrected STEM'
+2026-02-02 14:16:44,369 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:45,300 - INFO -   No more papers available
+2026-02-02 14:16:45,300 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:45,301 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:47,306 - INFO - 
+[Query 46/63] Processing: 'Flux pinning enhancement in REBCO through dual artificial pinning centers: BaHfO₃ nanoparticles and BaSnO₃ nanorods'
+2026-02-02 14:16:47,306 - INFO - Searching for: 'Flux pinning enhancement in REBCO through dual artificial pinning centers: BaHfO₃ nanoparticles and BaSnO₃ nanorods'
+2026-02-02 14:16:47,307 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:48,310 - INFO -   No more papers available
+2026-02-02 14:16:48,310 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:48,311 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:50,313 - INFO - 
+[Query 47/63] Processing: 'Vortex glass-liquid transition and pinning landscape in MOD-processed REBCO films for superconducting power cables'
+2026-02-02 14:16:50,313 - INFO - Searching for: 'Vortex glass-liquid transition and pinning landscape in MOD-processed REBCO films for superconducting power cables'
+2026-02-02 14:16:50,313 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:51,866 - INFO -   No more papers available
+2026-02-02 14:16:51,866 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:51,867 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:53,874 - INFO - 
+[Query 48/63] Processing: 'Pinning mechanism in REBCO coated conductors with BaTiO₃ perovskite nanoparticles via inkjet printing deposition'
+2026-02-02 14:16:53,874 - INFO - Searching for: 'Pinning mechanism in REBCO coated conductors with BaTiO₃ perovskite nanoparticles via inkjet printing deposition'
+2026-02-02 14:16:53,875 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:55,025 - INFO -   No more papers available
+2026-02-02 14:16:55,025 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:55,026 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:57,028 - INFO - 
+[Query 49/63] Processing: 'Angular-dependent critical current density in (Nd,Eu,Gd)BCO bulk superconductors with controlled porosity for enhanced pinning'
+2026-02-02 14:16:57,028 - INFO - Searching for: 'Angular-dependent critical current density in (Nd,Eu,Gd)BCO bulk superconductors with controlled porosity for enhanced pinning'
+2026-02-02 14:16:57,028 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:16:57,895 - INFO -   No more papers available
+2026-02-02 14:16:57,895 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:16:57,896 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:16:59,897 - INFO - 
+[Query 50/63] Processing: 'Flux pinning optimization in REBCO tapes for high-temperature superconducting motors using artificial pinning centers'
+2026-02-02 14:16:59,897 - INFO - Searching for: 'Flux pinning optimization in REBCO tapes for high-temperature superconducting motors using artificial pinning centers'
+2026-02-02 14:16:59,897 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:01,492 - INFO -   No more papers available
+2026-02-02 14:17:01,492 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:01,493 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:03,494 - INFO - 
+[Query 51/63] Processing: 'Microstructural evolution and pinning behavior in REBCO films grown on ion-beam assisted deposition (IBAD) substrates'
+2026-02-02 14:17:03,494 - INFO - Searching for: 'Microstructural evolution and pinning behavior in REBCO films grown on ion-beam assisted deposition (IBAD) substrates'
+2026-02-02 14:17:03,495 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:04,643 - INFO -   No more papers available
+2026-02-02 14:17:04,643 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:04,644 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:06,653 - INFO - 
+[Query 52/63] Processing: 'Flux pinning in REBCO coated conductors with BaCeO₃ artificial pinning centers via reactive co-evaporation'
+2026-02-02 14:17:06,653 - INFO - Searching for: 'Flux pinning in REBCO coated conductors with BaCeO₃ artificial pinning centers via reactive co-evaporation'
+2026-02-02 14:17:06,654 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:35,775 - ERROR - Request error: HTTPSConnectionPool(host='api.semanticscholar.org', port=443): Max retries exceeded with url: /graph/v1/paper/search?query=Flux+pinning+in+REBCO+coated+conductors+with+BaCeO%E2%82%83+artificial+pinning+centers+via+reactive+co-evaporation&fields=paperId%2CcorpusId%2CexternalIds%2Curl%2Ctitle%2Cabstract%2Cvenue%2CpublicationVenue%2Cyear%2CreferenceCount%2CcitationCount%2CinfluentialCitationCount%2CisOpenAccess%2CopenAccessPdf%2CfieldsOfStudy%2CpublicationTypes%2CpublicationDate%2Cjournal%2CcitationStyles%2Cauthors%2Cauthors.authorId%2Cauthors.name&year=2000-2026&openAccessPdf=&offset=0&limit=100 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)')))
+2026-02-02 14:17:35,776 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:35,776 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:37,777 - INFO - 
+[Query 53/63] Processing: 'Pinning force scaling in (Y,Sm)BCO bulk superconductors with controlled secondary phase inclusions for cryogenic applications'
+2026-02-02 14:17:37,777 - INFO - Searching for: 'Pinning force scaling in (Y,Sm)BCO bulk superconductors with controlled secondary phase inclusions for cryogenic applications'
+2026-02-02 14:17:37,778 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:39,612 - INFO -   No more papers available
+2026-02-02 14:17:39,612 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:39,613 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:41,628 - INFO - 
+[Query 54/63] Processing: 'In-situ synchrotron X-ray diffraction analysis of strain effects on flux pinning in MOCVD-grown REBCO tapes'
+2026-02-02 14:17:41,628 - INFO - Searching for: 'In-situ synchrotron X-ray diffraction analysis of strain effects on flux pinning in MOCVD-grown REBCO tapes'
+2026-02-02 14:17:41,628 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:43,907 - INFO -   No more papers available
+2026-02-02 14:17:43,907 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:43,908 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:45,915 - INFO - 
+[Query 55/63] Processing: 'Flux pinning enhancement in REBCO through substrate surface nanopatterning for high-field magnet applications'
+2026-02-02 14:17:45,915 - INFO - Searching for: 'Flux pinning enhancement in REBCO through substrate surface nanopatterning for high-field magnet applications'
+2026-02-02 14:17:45,916 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:47,060 - INFO -   No more papers available
+2026-02-02 14:17:47,060 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:47,061 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:49,072 - INFO - 
+[Query 56/63] Processing: 'Vortex dynamics and pinning in PLD-deposited (Y,Gd)BCO thin films with BaZrO₃-BaSnO₃ hybrid pinning centers'
+2026-02-02 14:17:49,072 - INFO - Searching for: 'Vortex dynamics and pinning in PLD-deposited (Y,Gd)BCO thin films with BaZrO₃-BaSnO₃ hybrid pinning centers'
+2026-02-02 14:17:49,072 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:50,457 - INFO -   No more papers available
+2026-02-02 14:17:50,457 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:50,458 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:52,471 - INFO - 
+[Query 57/63] Processing: 'Microstructural characterization of stacking fault pinning in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy'
+2026-02-02 14:17:52,471 - INFO - Searching for: 'Microstructural characterization of stacking fault pinning in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy'
+2026-02-02 14:17:52,471 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:53,725 - INFO -   No more papers available
+2026-02-02 14:17:53,725 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:53,726 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:55,739 - INFO - 
+[Query 58/63] Processing: 'Flux pinning optimization in REBCO superconducting wires for high-temperature superconducting generators using artificial pinning centers'
+2026-02-02 14:17:55,739 - INFO - Searching for: 'Flux pinning optimization in REBCO superconducting wires for high-temperature superconducting generators using artificial pinning centers'
+2026-02-02 14:17:55,740 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:56,806 - INFO -   No more papers available
+2026-02-02 14:17:56,807 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:56,807 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:17:58,811 - INFO - 
+[Query 59/63] Processing: 'Angular dependence of critical current density in MOD-processed REBCO films with BaHfO₃ nanorods for power cable applications'
+2026-02-02 14:17:58,811 - INFO - Searching for: 'Angular dependence of critical current density in MOD-processed REBCO films with BaHfO₃ nanorods for power cable applications'
+2026-02-02 14:17:58,811 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:17:59,531 - INFO -   No more papers available
+2026-02-02 14:17:59,531 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:17:59,532 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:18:01,544 - INFO - 
+[Query 60/63] Processing: 'Pinning mechanism in REBCO coated conductors grown on rolling-assisted biaxially textured substrates (RABiTS) with surface modifications'
+2026-02-02 14:18:01,544 - INFO - Searching for: 'Pinning mechanism in REBCO coated conductors grown on rolling-assisted biaxially textured substrates (RABiTS) with surface modifications'
+2026-02-02 14:18:01,544 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:18:02,734 - INFO -   No more papers available
+2026-02-02 14:18:02,735 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:18:02,736 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:18:04,749 - INFO - 
+[Query 61/63] Processing: 'Flux pinning in REBCO for superconducting magnetic levitation applications: defect engineering and vortex dynamics analysis'
+2026-02-02 14:18:04,749 - INFO - Searching for: 'Flux pinning in REBCO for superconducting magnetic levitation applications: defect engineering and vortex dynamics analysis'
+2026-02-02 14:18:04,750 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:18:06,159 - INFO -   No more papers available
+2026-02-02 14:18:06,159 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:18:06,160 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:18:08,168 - INFO - 
+[Query 62/63] Processing: 'Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation for high-field magnet applications'
+2026-02-02 14:18:08,168 - INFO - Searching for: 'Flux pinning in REBCO coated conductors with BaZrO₃ nanorods via reactive co-evaporation for high-field magnet applications'
+2026-02-02 14:18:08,168 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:18:09,577 - INFO -   No more papers available
+2026-02-02 14:18:09,577 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:18:09,578 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:18:11,589 - INFO - 
+[Query 63/63] Processing: 'Microstructural analysis of stacking fault pinning centers in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy'
+2026-02-02 14:18:11,589 - INFO - Searching for: 'Microstructural analysis of stacking fault pinning centers in melt-textured (Nd,Sm)BCO using high-resolution transmission electron microscopy'
+2026-02-02 14:18:11,589 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:18:13,966 - INFO -   No more papers available
+2026-02-02 14:18:13,966 - INFO -   Query complete: fetched 0 papers, 0 new unique added
+2026-02-02 14:18:13,967 - INFO -   Total unique papers so far: 1985
+2026-02-02 14:18:15,982 - INFO - 
+Crawl complete: 1985 unique papers saved to D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
+2026-02-02 14:20:58,255 - INFO - ============================================================
+2026-02-02 14:20:58,256 - INFO - REBCO Pinning Paper Search Pipeline
+2026-02-02 14:20:58,256 - INFO - ============================================================
+2026-02-02 14:20:58,256 - INFO - Seed Query: REBCO pinning
+2026-02-02 14:20:58,256 - INFO - Target Papers: 20000
+2026-02-02 14:20:58,256 - INFO - Year Range: 2000-2026
+2026-02-02 14:20:58,256 - INFO - ============================================================
+2026-02-02 14:20:58,256 - INFO - 
+[Step 1] Generating search queries...
+2026-02-02 14:20:58,256 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:20:58,526 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:21:03,828 - INFO - Generated 10 new queries
+2026-02-02 14:21:03,828 - INFO -   Query 1: artificial pinning centers REBCO coated conductors
+2026-02-02 14:21:03,828 - INFO -   Query 2: nanoparticle additions YBCO flux pinning enhancement
+2026-02-02 14:21:03,828 - INFO -   Query 3: GdBCO defect engineering critical current density
+2026-02-02 14:21:03,829 - INFO -   Query 4: SmBCO melt-texturing pinning force density
+2026-02-02 14:21:03,829 - INFO -   Query 5: REBCO coated conductor pinning landscape TEM characterization
+2026-02-02 14:21:03,829 - INFO -   Query 6: MOCVD REBCO films BaZrO3 nanorod pinning centers
+2026-02-02 14:21:03,829 - INFO -   Query 7: flux pinning mechanisms in MOD processed REBCO tapes
+2026-02-02 14:21:03,829 - INFO -   Query 8: REBCO superconducting magnets pinning optimization
+2026-02-02 14:21:03,829 - INFO -   Query 9: irradiation induced pinning centers in YBCO single crystals
+2026-02-02 14:21:03,829 - INFO -   Query 10: REBCO fault current limiter pinning requirements
+2026-02-02 14:21:04,340 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:21:04,398 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:21:11,121 - INFO - Generated 10 new queries
+2026-02-02 14:21:11,121 - INFO -   Query 1: REBCO coated conductor pinning optimization for high-field magnets
+2026-02-02 14:21:11,122 - INFO -   Query 2: BaHfO3 nanoparticle pinning in MOCVD processed YBCO thin films
+2026-02-02 14:21:11,122 - INFO -   Query 3: Pulsed laser deposition of REBCO with BZO nanorods for enhanced flux pinning
+2026-02-02 14:21:11,122 - INFO -   Query 4: Critical current anisotropy in REBCO tapes with correlated pinning centers
+2026-02-02 14:21:11,122 - INFO -   Query 5: Flux pinning scaling behavior in doped REBCO single crystals
+2026-02-02 14:21:11,122 - INFO -   Query 6: REBCO superconducting cables pinning requirements for fusion magnets
+2026-02-02 14:21:11,122 - INFO -   Query 7: TEM analysis of self-assembled nanorod pinning in MOD processed GdBCO
+2026-02-02 14:21:11,122 - INFO -   Query 8: Irradiation effects on pinning force density in SmBCO bulk superconductors
+2026-02-02 14:21:11,122 - INFO -   Query 9: REBCO coated conductor pinning landscape optimization for power transmission
+2026-02-02 14:21:11,122 - INFO -   Query 10: Combined pinning mechanisms in multilayer REBCO thin films for high Jc
+2026-02-02 14:21:11,632 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:21:11,695 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:34,560 - INFO - ============================================================
+2026-02-02 14:28:34,560 - INFO - REBCO Pinning Paper Search Pipeline
+2026-02-02 14:28:34,560 - INFO - ============================================================
+2026-02-02 14:28:34,560 - INFO - Seed Query: REBCO pinning
+2026-02-02 14:28:34,560 - INFO - Target Papers: 20000
+2026-02-02 14:28:34,560 - INFO - Year Range: 2000-2026
+2026-02-02 14:28:34,561 - INFO - ============================================================
+2026-02-02 14:28:34,561 - INFO - 
+[Step 1] Generating search queries...
+2026-02-02 14:28:34,561 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:34,854 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:37,996 - INFO - Generated 10 new queries
+2026-02-02 14:28:37,996 - INFO -   Query 1: BHO nanorod pinning
+2026-02-02 14:28:37,997 - INFO -   Query 2: MOD REBCO coated conductors
+2026-02-02 14:28:37,997 - INFO -   Query 3: pinning force scaling
+2026-02-02 14:28:37,997 - INFO -   Query 4: artificial pinning centers
+2026-02-02 14:28:37,997 - INFO -   Query 5: REBCO multilayer films
+2026-02-02 14:28:37,997 - INFO -   Query 6: irreversibility field Hirr
+2026-02-02 14:28:37,997 - INFO -   Query 7: nanoparticle pinning
+2026-02-02 14:28:37,997 - INFO -   Query 8: SmBCO coated conductors
+2026-02-02 14:28:37,997 - INFO -   Query 9: angular Jc anisotropy
+2026-02-02 14:28:37,997 - INFO -   Query 10: strain-induced pinning
+2026-02-02 14:28:38,509 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:38,576 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:42,041 - INFO - Generated 10 new queries
+2026-02-02 14:28:42,041 - INFO -   Query 1: REBCO stacking fault pinning
+2026-02-02 14:28:42,042 - INFO -   Query 2: EuBCO coated conductors
+2026-02-02 14:28:42,042 - INFO -   Query 3: pinning force density Fp
+2026-02-02 14:28:42,042 - INFO -   Query 4: BZO nanoparticle pinning
+2026-02-02 14:28:42,042 - INFO -   Query 5: REBCO PLD multilayer films
+2026-02-02 14:28:42,042 - INFO -   Query 6: high-field REBCO magnets
+2026-02-02 14:28:42,042 - INFO -   Query 7: REBCO vortex pinning
+2026-02-02 14:28:42,042 - INFO -   Query 8: YBCO artificial pinning
+2026-02-02 14:28:42,042 - INFO -   Query 9: REBCO critical current Jc
+2026-02-02 14:28:42,042 - INFO -   Query 10: GdYBCO coated conductors
+2026-02-02 14:28:42,545 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:42,610 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:46,469 - INFO - Generated 9 new queries
+2026-02-02 14:28:46,469 - INFO -   Query 1: REBCO vortex dynamics
+2026-02-02 14:28:46,470 - INFO -   Query 2: YBCO flux creep
+2026-02-02 14:28:46,470 - INFO -   Query 3: REBCO critical temperature Tc
+2026-02-02 14:28:46,470 - INFO -   Query 4: REBCO thin film pinning
+2026-02-02 14:28:46,470 - INFO -   Query 5: GdBCO multilayer films
+2026-02-02 14:28:46,470 - INFO -   Query 6: REBCO flux pinning anisotropy
+2026-02-02 14:28:46,470 - INFO -   Query 7: SmBCO artificial pinning
+2026-02-02 14:28:46,470 - INFO -   Query 8: REBCO coated conductor Jc
+2026-02-02 14:28:46,470 - INFO -   Query 9: REBCO pinning force maximum
+2026-02-02 14:28:46,970 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:47,031 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:50,945 - INFO - Generated 10 new queries
+2026-02-02 14:28:50,945 - INFO -   Query 1: REBCO vortex glass
+2026-02-02 14:28:50,945 - INFO -   Query 2: YBCO flux pinning
+2026-02-02 14:28:50,945 - INFO -   Query 3: REBCO pinning landscape
+2026-02-02 14:28:50,945 - INFO -   Query 4: BZO nanorod REBCO
+2026-02-02 14:28:50,946 - INFO -   Query 5: REBCO coated conductor anisotropy
+2026-02-02 14:28:50,946 - INFO -   Query 6: REBCO multilayer pinning
+2026-02-02 14:28:50,946 - INFO -   Query 7: REBCO flux creep activation
+2026-02-02 14:28:50,946 - INFO -   Query 8: GdBCO pinning force
+2026-02-02 14:28:50,946 - INFO -   Query 9: REBCO vortex lattice
+2026-02-02 14:28:50,946 - INFO -   Query 10: YBCO artificial pinning centers
+2026-02-02 14:28:51,458 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:51,521 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:55,290 - INFO - Generated 10 new queries
+2026-02-02 14:28:55,290 - INFO -   Query 1: REBCO vortex liquid
+2026-02-02 14:28:55,290 - INFO -   Query 2: YBCO flux pinning anisotropy
+2026-02-02 14:28:55,290 - INFO -   Query 3: REBCO pinning force anisotropy
+2026-02-02 14:28:55,290 - INFO -   Query 4: BHO nanoparticle pinning
+2026-02-02 14:28:55,290 - INFO -   Query 5: REBCO coated conductor strain
+2026-02-02 14:28:55,290 - INFO -   Query 6: REBCO vortex phase diagram
+2026-02-02 14:28:55,290 - INFO -   Query 7: YBCO multilayer pinning
+2026-02-02 14:28:55,291 - INFO -   Query 8: REBCO flux pinning crossover
+2026-02-02 14:28:55,291 - INFO -   Query 9: GdBCO artificial pinning
+2026-02-02 14:28:55,291 - INFO -   Query 10: REBCO pinning center density
+2026-02-02 14:28:55,805 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:28:55,871 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:28:59,433 - INFO - Generated 3 new queries
+2026-02-02 14:28:59,433 - INFO -   Query 1: REBCO vortex pinning anisotropy
+2026-02-02 14:28:59,433 - INFO -   Query 2: YBCO multilayer pinning centers
+2026-02-02 14:28:59,433 - INFO -   Query 3: GdBCO artificial pinning centers
+2026-02-02 14:28:59,935 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:29:00,000 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:29:03,829 - INFO - Generated 9 new queries
+2026-02-02 14:29:03,829 - INFO -   Query 1: YBCO coated conductor Jc
+2026-02-02 14:29:03,829 - INFO -   Query 2: BHO nanorod REBCO
+2026-02-02 14:29:03,829 - INFO -   Query 3: REBCO multilayer pinning centers
+2026-02-02 14:29:03,829 - INFO -   Query 4: GdBCO flux pinning
+2026-02-02 14:29:03,829 - INFO -   Query 5: SmBCO multilayer films
+2026-02-02 14:29:03,829 - INFO -   Query 6: REBCO pinning force density
+2026-02-02 14:29:03,829 - INFO -   Query 7: EuBCO artificial pinning
+2026-02-02 14:29:03,829 - INFO -   Query 8: REBCO vortex glass transition
+2026-02-02 14:29:03,829 - INFO -   Query 9: YBCO flux pinning scaling
+2026-02-02 14:29:04,344 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:29:04,415 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:29:08,068 - INFO - Generated 3 new queries
+2026-02-02 14:29:08,068 - INFO -   Query 1: BZO nanoparticle REBCO
+2026-02-02 14:29:08,068 - INFO -   Query 2: SmBCO coated conductor Jc
+2026-02-02 14:29:08,068 - INFO -   Query 3: EuBCO multilayer films
+2026-02-02 14:29:08,579 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:29:08,664 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:29:12,753 - INFO - Generated 7 new queries
+2026-02-02 14:29:12,753 - INFO -   Query 1: REBCO vortex matter
+2026-02-02 14:29:12,754 - INFO -   Query 2: GdBCO coated conductor anisotropy
+2026-02-02 14:29:12,754 - INFO -   Query 3: REBCO pinning center morphology
+2026-02-02 14:29:12,754 - INFO -   Query 4: SmBCO multilayer pinning
+2026-02-02 14:29:12,754 - INFO -   Query 5: REBCO vortex pinning crossover
+2026-02-02 14:29:12,754 - INFO -   Query 6: EuBCO coated conductor Jc
+2026-02-02 14:29:12,754 - INFO -   Query 7: BHO nanoparticle REBCO
+2026-02-02 14:29:13,263 - INFO - Generating 10 new queries from seed: 'REBCO pinning'
+2026-02-02 14:29:13,335 - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-02 14:29:16,810 - INFO - Generated 0 new queries
+2026-02-02 14:29:16,810 - WARNING - No new queries generated, stopping
+2026-02-02 14:29:16,810 - INFO - 
+Generated 72 queries:
+2026-02-02 14:29:16,811 - INFO -   1. REBCO pinning
+2026-02-02 14:29:16,811 - INFO -   2. BHO nanorod pinning
+2026-02-02 14:29:16,811 - INFO -   3. MOD REBCO coated conductors
+2026-02-02 14:29:16,811 - INFO -   4. pinning force scaling
+2026-02-02 14:29:16,811 - INFO -   5. artificial pinning centers
+2026-02-02 14:29:16,811 - INFO -   6. REBCO multilayer films
+2026-02-02 14:29:16,811 - INFO -   7. irreversibility field Hirr
+2026-02-02 14:29:16,811 - INFO -   8. nanoparticle pinning
+2026-02-02 14:29:16,811 - INFO -   9. SmBCO coated conductors
+2026-02-02 14:29:16,811 - INFO -   10. angular Jc anisotropy
+2026-02-02 14:29:16,811 - INFO -   11. strain-induced pinning
+2026-02-02 14:29:16,811 - INFO -   12. REBCO stacking fault pinning
+2026-02-02 14:29:16,811 - INFO -   13. EuBCO coated conductors
+2026-02-02 14:29:16,811 - INFO -   14. pinning force density Fp
+2026-02-02 14:29:16,811 - INFO -   15. BZO nanoparticle pinning
+2026-02-02 14:29:16,811 - INFO -   16. REBCO PLD multilayer films
+2026-02-02 14:29:16,811 - INFO -   17. high-field REBCO magnets
+2026-02-02 14:29:16,812 - INFO -   18. REBCO vortex pinning
+2026-02-02 14:29:16,812 - INFO -   19. YBCO artificial pinning
+2026-02-02 14:29:16,812 - INFO -   20. REBCO critical current Jc
+2026-02-02 14:29:16,812 - INFO -   21. GdYBCO coated conductors
+2026-02-02 14:29:16,812 - INFO -   22. REBCO vortex dynamics
+2026-02-02 14:29:16,812 - INFO -   23. YBCO flux creep
+2026-02-02 14:29:16,812 - INFO -   24. REBCO critical temperature Tc
+2026-02-02 14:29:16,812 - INFO -   25. REBCO thin film pinning
+2026-02-02 14:29:16,812 - INFO -   26. GdBCO multilayer films
+2026-02-02 14:29:16,812 - INFO -   27. REBCO flux pinning anisotropy
+2026-02-02 14:29:16,812 - INFO -   28. SmBCO artificial pinning
+2026-02-02 14:29:16,812 - INFO -   29. REBCO coated conductor Jc
+2026-02-02 14:29:16,812 - INFO -   30. REBCO pinning force maximum
+2026-02-02 14:29:16,812 - INFO -   31. REBCO vortex glass
+2026-02-02 14:29:16,812 - INFO -   32. YBCO flux pinning
+2026-02-02 14:29:16,812 - INFO -   33. REBCO pinning landscape
+2026-02-02 14:29:16,813 - INFO -   34. BZO nanorod REBCO
+2026-02-02 14:29:16,813 - INFO -   35. REBCO coated conductor anisotropy
+2026-02-02 14:29:16,813 - INFO -   36. REBCO multilayer pinning
+2026-02-02 14:29:16,813 - INFO -   37. REBCO flux creep activation
+2026-02-02 14:29:16,813 - INFO -   38. GdBCO pinning force
+2026-02-02 14:29:16,813 - INFO -   39. REBCO vortex lattice
+2026-02-02 14:29:16,813 - INFO -   40. YBCO artificial pinning centers
+2026-02-02 14:29:16,813 - INFO -   41. REBCO vortex liquid
+2026-02-02 14:29:16,813 - INFO -   42. YBCO flux pinning anisotropy
+2026-02-02 14:29:16,813 - INFO -   43. REBCO pinning force anisotropy
+2026-02-02 14:29:16,813 - INFO -   44. BHO nanoparticle pinning
+2026-02-02 14:29:16,814 - INFO -   45. REBCO coated conductor strain
+2026-02-02 14:29:16,814 - INFO -   46. REBCO vortex phase diagram
+2026-02-02 14:29:16,814 - INFO -   47. YBCO multilayer pinning
+2026-02-02 14:29:16,814 - INFO -   48. REBCO flux pinning crossover
+2026-02-02 14:29:16,814 - INFO -   49. GdBCO artificial pinning
+2026-02-02 14:29:16,814 - INFO -   50. REBCO pinning center density
+2026-02-02 14:29:16,814 - INFO -   51. REBCO vortex pinning anisotropy
+2026-02-02 14:29:16,814 - INFO -   52. YBCO multilayer pinning centers
+2026-02-02 14:29:16,814 - INFO -   53. GdBCO artificial pinning centers
+2026-02-02 14:29:16,814 - INFO -   54. YBCO coated conductor Jc
+2026-02-02 14:29:16,814 - INFO -   55. BHO nanorod REBCO
+2026-02-02 14:29:16,814 - INFO -   56. REBCO multilayer pinning centers
+2026-02-02 14:29:16,814 - INFO -   57. GdBCO flux pinning
+2026-02-02 14:29:16,814 - INFO -   58. SmBCO multilayer films
+2026-02-02 14:29:16,814 - INFO -   59. REBCO pinning force density
+2026-02-02 14:29:16,815 - INFO -   60. EuBCO artificial pinning
+2026-02-02 14:29:16,815 - INFO -   61. REBCO vortex glass transition
+2026-02-02 14:29:16,815 - INFO -   62. YBCO flux pinning scaling
+2026-02-02 14:29:16,815 - INFO -   63. BZO nanoparticle REBCO
+2026-02-02 14:29:16,815 - INFO -   64. SmBCO coated conductor Jc
+2026-02-02 14:29:16,815 - INFO -   65. EuBCO multilayer films
+2026-02-02 14:29:16,815 - INFO -   66. REBCO vortex matter
+2026-02-02 14:29:16,815 - INFO -   67. GdBCO coated conductor anisotropy
+2026-02-02 14:29:16,815 - INFO -   68. REBCO pinning center morphology
+2026-02-02 14:29:16,815 - INFO -   69. SmBCO multilayer pinning
+2026-02-02 14:29:16,815 - INFO -   70. REBCO vortex pinning crossover
+2026-02-02 14:29:16,815 - INFO -   71. EuBCO coated conductor Jc
+2026-02-02 14:29:16,815 - INFO -   72. BHO nanoparticle REBCO
+2026-02-02 14:29:16,815 - INFO - 
+[Step 2] Crawling papers from Semantic Scholar...
+2026-02-02 14:29:16,816 - INFO - All results saved to: results/REBCO_pinning.jsonl
+2026-02-02 14:29:16,816 - INFO - Starting crawl with 72 queries
+2026-02-02 14:29:16,816 - INFO - Target: 20000 unique papers
+2026-02-02 14:29:16,816 - INFO - Output file: D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
+2026-02-02 14:29:16,816 - INFO - 
+[Query 1/72] Processing: 'REBCO pinning'
+2026-02-02 14:29:16,816 - INFO - Searching for: 'REBCO pinning'
+2026-02-02 14:29:16,816 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:29:19,737 - INFO -   [Page 1] Fetched 100 papers, +100 new unique (total unique: 100, available: 44493)
+2026-02-02 14:29:24,457 - INFO -   [Page 2] Fetched 100 papers, +98 new unique (total unique: 198, available: 44494)
+2026-02-02 14:29:29,212 - INFO -   [Page 3] Fetched 100 papers, +100 new unique (total unique: 298, available: 44490)
+2026-02-02 14:29:33,881 - INFO -   [Page 4] Fetched 100 papers, +98 new unique (total unique: 396, available: 44492)
+2026-02-02 14:29:38,217 - INFO -   [Page 5] Fetched 100 papers, +95 new unique (total unique: 491, available: 44494)
+2026-02-02 14:29:42,637 - INFO -   [Page 6] Fetched 100 papers, +100 new unique (total unique: 591, available: 44493)
+2026-02-02 14:29:47,498 - INFO -   [Page 7] Fetched 100 papers, +98 new unique (total unique: 689, available: 44494)
+2026-02-02 14:29:52,340 - INFO -   [Page 8] Fetched 100 papers, +100 new unique (total unique: 789, available: 44491)
+2026-02-02 14:29:56,836 - INFO -   [Page 9] Fetched 100 papers, +97 new unique (total unique: 886, available: 44494)
+2026-02-02 14:30:01,642 - INFO -   [Page 10] Fetched 100 papers, +100 new unique (total unique: 986, available: 44492)
+2026-02-02 14:30:01,642 - INFO -   Query complete: fetched 1000 papers, 986 new unique added
+2026-02-02 14:30:01,643 - INFO -   Total unique papers so far: 986
+2026-02-02 14:30:03,645 - INFO - 
+[Query 2/72] Processing: 'BHO nanorod pinning'
+2026-02-02 14:30:03,645 - INFO - Searching for: 'BHO nanorod pinning'
+2026-02-02 14:30:03,645 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:30:05,877 - INFO -   [Page 1] Fetched 90 papers, +73 new unique (total unique: 1059, available: 90)
+2026-02-02 14:30:05,877 - INFO -   Query complete: fetched 90 papers, 73 new unique added
+2026-02-02 14:30:05,878 - INFO -   Total unique papers so far: 1059
+2026-02-02 14:30:07,883 - INFO - 
+[Query 3/72] Processing: 'MOD REBCO coated conductors'
+2026-02-02 14:30:07,883 - INFO - Searching for: 'MOD REBCO coated conductors'
+2026-02-02 14:30:07,883 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:30:10,342 - INFO -   [Page 1] Fetched 100 papers, +45 new unique (total unique: 1104, available: 169)
+2026-02-02 14:30:14,424 - INFO -   [Page 2] Fetched 69 papers, +41 new unique (total unique: 1145, available: 169)
+2026-02-02 14:30:14,425 - INFO -   Query complete: fetched 169 papers, 86 new unique added
+2026-02-02 14:30:14,426 - INFO -   Total unique papers so far: 1145
+2026-02-02 14:30:16,433 - INFO - 
+[Query 4/72] Processing: 'pinning force scaling'
+2026-02-02 14:30:16,433 - INFO - Searching for: 'pinning force scaling'
+2026-02-02 14:30:16,433 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:30:19,035 - INFO -   [Page 1] Fetched 100 papers, +86 new unique (total unique: 1231, available: 40228)
+2026-02-02 14:30:24,387 - INFO -   [Page 2] Fetched 100 papers, +69 new unique (total unique: 1300, available: 40228)
+2026-02-02 14:30:29,517 - INFO -   [Page 3] Fetched 100 papers, +64 new unique (total unique: 1364, available: 40228)
+2026-02-02 14:30:35,001 - INFO -   [Page 4] Fetched 100 papers, +82 new unique (total unique: 1446, available: 40228)
+2026-02-02 14:30:39,906 - INFO -   [Page 5] Fetched 100 papers, +91 new unique (total unique: 1537, available: 40228)
+2026-02-02 14:30:45,403 - INFO -   [Page 6] Fetched 100 papers, +89 new unique (total unique: 1626, available: 40228)
+2026-02-02 14:30:50,284 - INFO -   [Page 7] Fetched 100 papers, +92 new unique (total unique: 1718, available: 40228)
+2026-02-02 14:30:55,899 - INFO -   [Page 8] Fetched 100 papers, +92 new unique (total unique: 1810, available: 40228)
+2026-02-02 14:31:01,105 - INFO -   [Page 9] Fetched 100 papers, +87 new unique (total unique: 1897, available: 40228)
+2026-02-02 14:31:06,610 - INFO -   [Page 10] Fetched 100 papers, +93 new unique (total unique: 1990, available: 40228)
+2026-02-02 14:31:06,610 - INFO -   Query complete: fetched 1000 papers, 845 new unique added
+2026-02-02 14:31:06,611 - INFO -   Total unique papers so far: 1990
+2026-02-02 14:31:08,624 - INFO - 
+[Query 5/72] Processing: 'artificial pinning centers'
+2026-02-02 14:31:08,624 - INFO - Searching for: 'artificial pinning centers'
+2026-02-02 14:31:08,624 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:31:11,369 - INFO -   [Page 1] Fetched 100 papers, +69 new unique (total unique: 2059, available: 10946)
+2026-02-02 14:31:15,644 - INFO -   [Page 2] Fetched 100 papers, +80 new unique (total unique: 2139, available: 10947)
+2026-02-02 14:31:21,986 - INFO -   [Page 3] Fetched 100 papers, +79 new unique (total unique: 2218, available: 10946)
+2026-02-02 14:31:26,908 - INFO -   [Page 4] Fetched 100 papers, +86 new unique (total unique: 2304, available: 10946)
+2026-02-02 14:31:32,061 - INFO -   [Page 5] Fetched 100 papers, +87 new unique (total unique: 2391, available: 10946)
+2026-02-02 14:31:36,253 - INFO -   [Page 6] Fetched 100 papers, +87 new unique (total unique: 2478, available: 10945)
+2026-02-02 14:31:41,267 - INFO -   [Page 7] Fetched 100 papers, +87 new unique (total unique: 2565, available: 10947)
+2026-02-02 14:31:45,743 - INFO -   [Page 8] Fetched 100 papers, +92 new unique (total unique: 2657, available: 10946)
+2026-02-02 14:31:51,095 - INFO -   [Page 9] Fetched 100 papers, +89 new unique (total unique: 2746, available: 10947)
+2026-02-02 14:31:56,355 - INFO -   [Page 10] Fetched 100 papers, +91 new unique (total unique: 2837, available: 10946)
+2026-02-02 14:31:56,356 - INFO -   Query complete: fetched 1000 papers, 847 new unique added
+2026-02-02 14:31:56,357 - INFO -   Total unique papers so far: 2837
+2026-02-02 14:31:58,369 - INFO - 
+[Query 6/72] Processing: 'REBCO multilayer films'
+2026-02-02 14:31:58,369 - INFO - Searching for: 'REBCO multilayer films'
+2026-02-02 14:31:58,369 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:32:01,531 - INFO -   [Page 1] Fetched 100 papers, +96 new unique (total unique: 2933, available: 5534)
+2026-02-02 14:32:05,929 - INFO -   [Page 2] Fetched 100 papers, +96 new unique (total unique: 3029, available: 5534)
+2026-02-02 14:32:10,324 - INFO -   [Page 3] Fetched 100 papers, +99 new unique (total unique: 3128, available: 5534)
+2026-02-02 14:32:14,690 - INFO -   [Page 4] Fetched 100 papers, +95 new unique (total unique: 3223, available: 5534)
+2026-02-02 14:32:19,471 - INFO -   [Page 5] Fetched 100 papers, +96 new unique (total unique: 3319, available: 5534)
+2026-02-02 14:32:24,057 - INFO -   [Page 6] Fetched 100 papers, +98 new unique (total unique: 3417, available: 5534)
+2026-02-02 14:32:28,506 - INFO -   [Page 7] Fetched 100 papers, +99 new unique (total unique: 3516, available: 5534)
+2026-02-02 14:32:33,173 - INFO -   [Page 8] Fetched 100 papers, +94 new unique (total unique: 3610, available: 5534)
+2026-02-02 14:32:38,087 - INFO -   [Page 9] Fetched 100 papers, +97 new unique (total unique: 3707, available: 5534)
+2026-02-02 14:32:43,200 - INFO -   [Page 10] Fetched 100 papers, +97 new unique (total unique: 3804, available: 5534)
+2026-02-02 14:32:43,200 - INFO -   Query complete: fetched 1000 papers, 967 new unique added
+2026-02-02 14:32:43,201 - INFO -   Total unique papers so far: 3804
+2026-02-02 14:32:45,214 - INFO - 
+[Query 7/72] Processing: 'irreversibility field Hirr'
+2026-02-02 14:32:45,214 - INFO - Searching for: 'irreversibility field Hirr'
+2026-02-02 14:32:45,215 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:32:47,357 - INFO -   [Page 1] Fetched 100 papers, +86 new unique (total unique: 3890, available: 4620)
+2026-02-02 14:32:51,547 - INFO -   [Page 2] Fetched 100 papers, +97 new unique (total unique: 3987, available: 4620)
+2026-02-02 14:32:55,862 - INFO -   [Page 3] Fetched 100 papers, +86 new unique (total unique: 4073, available: 4620)
+2026-02-02 14:32:59,583 - INFO -   [Page 4] Fetched 100 papers, +94 new unique (total unique: 4167, available: 4620)
+2026-02-02 14:33:03,938 - INFO -   [Page 5] Fetched 100 papers, +92 new unique (total unique: 4259, available: 4620)
+2026-02-02 14:33:08,896 - INFO -   [Page 6] Fetched 100 papers, +94 new unique (total unique: 4353, available: 4620)
+2026-02-02 14:33:13,901 - INFO -   [Page 7] Fetched 100 papers, +99 new unique (total unique: 4452, available: 4620)
+2026-02-02 14:33:18,141 - INFO -   [Page 8] Fetched 100 papers, +97 new unique (total unique: 4549, available: 4620)
+2026-02-02 14:33:22,467 - INFO -   [Page 9] Fetched 100 papers, +99 new unique (total unique: 4648, available: 4620)
+2026-02-02 14:33:26,819 - INFO -   [Page 10] Fetched 100 papers, +97 new unique (total unique: 4745, available: 4620)
+2026-02-02 14:33:26,819 - INFO -   Query complete: fetched 1000 papers, 941 new unique added
+2026-02-02 14:33:26,820 - INFO -   Total unique papers so far: 4745
+2026-02-02 14:33:28,822 - INFO - 
+[Query 8/72] Processing: 'nanoparticle pinning'
+2026-02-02 14:33:28,822 - INFO - Searching for: 'nanoparticle pinning'
+2026-02-02 14:33:28,822 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:33:31,817 - INFO -   [Page 1] Fetched 100 papers, +68 new unique (total unique: 4813, available: 229024)
+2026-02-02 14:33:36,387 - INFO -   [Page 2] Fetched 100 papers, +65 new unique (total unique: 4878, available: 229024)
+2026-02-02 14:33:40,958 - INFO -   [Page 3] Fetched 100 papers, +54 new unique (total unique: 4932, available: 229024)
+2026-02-02 14:33:46,060 - INFO -   [Page 4] Fetched 100 papers, +86 new unique (total unique: 5018, available: 229024)
+2026-02-02 14:33:51,045 - INFO -   [Page 5] Fetched 100 papers, +88 new unique (total unique: 5106, available: 229024)
+2026-02-02 14:33:56,346 - INFO -   [Page 6] Fetched 100 papers, +92 new unique (total unique: 5198, available: 229024)
+2026-02-02 14:34:01,369 - INFO -   [Page 7] Fetched 100 papers, +97 new unique (total unique: 5295, available: 229024)
+2026-02-02 14:34:06,621 - INFO -   [Page 8] Fetched 100 papers, +78 new unique (total unique: 5373, available: 229024)
+2026-02-02 14:34:11,332 - INFO -   [Page 9] Fetched 100 papers, +70 new unique (total unique: 5443, available: 229024)
+2026-02-02 14:34:15,908 - INFO -   [Page 10] Fetched 100 papers, +69 new unique (total unique: 5512, available: 229024)
+2026-02-02 14:34:15,908 - INFO -   Query complete: fetched 1000 papers, 767 new unique added
+2026-02-02 14:34:15,909 - INFO -   Total unique papers so far: 5512
+2026-02-02 14:34:17,913 - INFO - 
+[Query 9/72] Processing: 'SmBCO coated conductors'
+2026-02-02 14:34:17,913 - INFO - Searching for: 'SmBCO coated conductors'
+2026-02-02 14:34:17,913 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:34:21,393 - INFO -   [Page 1] Fetched 100 papers, +55 new unique (total unique: 5567, available: 1027)
+2026-02-02 14:34:25,386 - INFO -   [Page 2] Fetched 100 papers, +74 new unique (total unique: 5641, available: 1027)
+2026-02-02 14:34:30,362 - INFO -   [Page 3] Fetched 100 papers, +87 new unique (total unique: 5728, available: 1027)
+2026-02-02 14:34:35,987 - INFO -   [Page 4] Fetched 100 papers, +88 new unique (total unique: 5816, available: 1027)
+2026-02-02 14:34:40,581 - INFO -   [Page 5] Fetched 100 papers, +73 new unique (total unique: 5889, available: 1027)
+2026-02-02 14:34:45,203 - INFO -   [Page 6] Fetched 100 papers, +72 new unique (total unique: 5961, available: 1027)
+2026-02-02 14:34:50,566 - INFO -   [Page 7] Fetched 100 papers, +83 new unique (total unique: 6044, available: 1027)
+2026-02-02 14:34:54,323 - INFO -   [Page 8] Fetched 100 papers, +86 new unique (total unique: 6130, available: 1027)
+2026-02-02 14:34:58,311 - INFO -   [Page 9] Fetched 100 papers, +84 new unique (total unique: 6214, available: 1027)
+2026-02-02 14:35:03,396 - INFO -   [Page 10] Fetched 100 papers, +84 new unique (total unique: 6298, available: 1027)
+2026-02-02 14:35:03,396 - INFO -   Query complete: fetched 1000 papers, 786 new unique added
+2026-02-02 14:35:03,398 - INFO -   Total unique papers so far: 6298
+2026-02-02 14:35:05,404 - INFO - 
+[Query 10/72] Processing: 'angular Jc anisotropy'
+2026-02-02 14:35:05,404 - INFO - Searching for: 'angular Jc anisotropy'
+2026-02-02 14:35:05,405 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:35:07,999 - INFO -   [Page 1] Fetched 100 papers, +87 new unique (total unique: 6385, available: 3278)
+2026-02-02 14:35:12,860 - INFO -   [Page 2] Fetched 100 papers, +94 new unique (total unique: 6479, available: 3278)
+2026-02-02 14:35:16,745 - INFO -   [Page 3] Fetched 100 papers, +94 new unique (total unique: 6573, available: 3278)
+2026-02-02 14:35:21,517 - INFO -   [Page 4] Fetched 100 papers, +96 new unique (total unique: 6669, available: 3278)
+2026-02-02 14:35:26,659 - INFO -   [Page 5] Fetched 100 papers, +96 new unique (total unique: 6765, available: 3278)
+2026-02-02 14:35:31,565 - INFO -   [Page 6] Fetched 100 papers, +92 new unique (total unique: 6857, available: 3278)
+2026-02-02 14:35:36,898 - INFO -   [Page 7] Fetched 100 papers, +96 new unique (total unique: 6953, available: 3278)
+2026-02-02 14:35:42,811 - INFO -   [Page 8] Fetched 100 papers, +92 new unique (total unique: 7045, available: 3278)
+2026-02-02 14:35:47,596 - INFO -   [Page 9] Fetched 100 papers, +94 new unique (total unique: 7139, available: 3278)
+2026-02-02 14:35:52,516 - INFO -   [Page 10] Fetched 100 papers, +91 new unique (total unique: 7230, available: 3278)
+2026-02-02 14:35:52,516 - INFO -   Query complete: fetched 1000 papers, 932 new unique added
+2026-02-02 14:35:52,517 - INFO -   Total unique papers so far: 7230
+2026-02-02 14:35:54,525 - INFO - 
+[Query 11/72] Processing: 'strain-induced pinning'
+2026-02-02 14:35:54,525 - INFO - Searching for: 'strain-induced pinning'
+2026-02-02 14:35:54,526 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:35:57,090 - INFO -   [Page 1] Fetched 100 papers, +88 new unique (total unique: 7318, available: 68058)
+2026-02-02 14:36:02,324 - INFO -   [Page 2] Fetched 100 papers, +90 new unique (total unique: 7408, available: 68058)
+2026-02-02 14:36:06,697 - INFO -   [Page 3] Fetched 100 papers, +85 new unique (total unique: 7493, available: 68058)
+2026-02-02 14:36:11,523 - INFO -   [Page 4] Fetched 100 papers, +77 new unique (total unique: 7570, available: 68058)
+2026-02-02 14:36:16,600 - INFO -   [Page 5] Fetched 100 papers, +80 new unique (total unique: 7650, available: 68058)
+2026-02-02 14:36:21,499 - INFO -   [Page 6] Fetched 100 papers, +85 new unique (total unique: 7735, available: 68058)
+2026-02-02 14:36:26,167 - INFO -   [Page 7] Fetched 100 papers, +79 new unique (total unique: 7814, available: 68058)
+2026-02-02 14:36:30,917 - INFO -   [Page 8] Fetched 100 papers, +82 new unique (total unique: 7896, available: 68058)
+2026-02-02 14:36:35,222 - INFO -   [Page 9] Fetched 100 papers, +81 new unique (total unique: 7977, available: 68058)
+2026-02-02 14:36:40,280 - INFO -   [Page 10] Fetched 100 papers, +73 new unique (total unique: 8050, available: 68058)
+2026-02-02 14:36:40,280 - INFO -   Query complete: fetched 1000 papers, 820 new unique added
+2026-02-02 14:36:40,281 - INFO -   Total unique papers so far: 8050
+2026-02-02 14:36:42,290 - INFO - 
+[Query 12/72] Processing: 'REBCO stacking fault pinning'
+2026-02-02 14:36:42,290 - INFO - Searching for: 'REBCO stacking fault pinning'
+2026-02-02 14:36:42,290 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:36:44,351 - INFO -   [Page 1] Fetched 66 papers, +45 new unique (total unique: 8095, available: 66)
+2026-02-02 14:36:44,351 - INFO -   Query complete: fetched 66 papers, 45 new unique added
+2026-02-02 14:36:44,352 - INFO -   Total unique papers so far: 8095
+2026-02-02 14:36:46,357 - INFO - 
+[Query 13/72] Processing: 'EuBCO coated conductors'
+2026-02-02 14:36:46,357 - INFO - Searching for: 'EuBCO coated conductors'
+2026-02-02 14:36:46,357 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:36:48,814 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:36:53,163 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:36:57,594 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:37:02,096 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:37:06,732 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:37:10,943 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:37:15,298 - INFO -   [Page 7] Fetched 100 papers, +0 new unique (total unique: 8095, available: 1027)
+2026-02-02 14:37:20,341 - INFO -   [Page 8] Fetched 100 papers, +1 new unique (total unique: 8096, available: 1027)
+2026-02-02 14:37:31,719 - ERROR - Request error: 504 Server Error: Gateway Timeout for url: https://api.semanticscholar.org/graph/v1/paper/search?query=EuBCO+coated+conductors&fields=paperId%2CcorpusId%2CexternalIds%2Curl%2Ctitle%2Cabstract%2Cvenue%2CpublicationVenue%2Cyear%2CreferenceCount%2CcitationCount%2CinfluentialCitationCount%2CisOpenAccess%2CopenAccessPdf%2CfieldsOfStudy%2CpublicationTypes%2CpublicationDate%2Cjournal%2CcitationStyles%2Cauthors%2Cauthors.authorId%2Cauthors.name&year=2000-2026&openAccessPdf=&offset=800&limit=100
+2026-02-02 14:37:31,720 - INFO -   Query complete: fetched 800 papers, 1 new unique added
+2026-02-02 14:37:31,721 - INFO -   Total unique papers so far: 8096
+2026-02-02 14:37:33,721 - INFO - 
+[Query 14/72] Processing: 'pinning force density Fp'
+2026-02-02 14:37:33,721 - INFO - Searching for: 'pinning force density Fp'
+2026-02-02 14:37:33,721 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:37:36,234 - INFO -   [Page 1] Fetched 100 papers, +26 new unique (total unique: 8122, available: 424)
+2026-02-02 14:37:40,248 - INFO -   [Page 2] Fetched 100 papers, +41 new unique (total unique: 8163, available: 424)
+2026-02-02 14:37:44,676 - INFO -   [Page 3] Fetched 100 papers, +57 new unique (total unique: 8220, available: 424)
+2026-02-02 14:37:49,222 - INFO -   [Page 4] Fetched 100 papers, +70 new unique (total unique: 8290, available: 424)
+2026-02-02 14:37:52,995 - INFO -   [Page 5] Fetched 24 papers, +19 new unique (total unique: 8309, available: 424)
+2026-02-02 14:37:52,996 - INFO -   Query complete: fetched 424 papers, 213 new unique added
+2026-02-02 14:37:52,998 - INFO -   Total unique papers so far: 8309
+2026-02-02 14:37:55,001 - INFO - 
+[Query 15/72] Processing: 'BZO nanoparticle pinning'
+2026-02-02 14:37:55,001 - INFO - Searching for: 'BZO nanoparticle pinning'
+2026-02-02 14:37:55,001 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:37:57,326 - INFO -   [Page 1] Fetched 100 papers, +9 new unique (total unique: 8318, available: 668)
+2026-02-02 14:38:01,976 - INFO -   [Page 2] Fetched 100 papers, +6 new unique (total unique: 8324, available: 667)
+2026-02-02 14:38:06,518 - INFO -   [Page 3] Fetched 100 papers, +11 new unique (total unique: 8335, available: 667)
+2026-02-02 14:38:10,744 - INFO -   [Page 4] Fetched 100 papers, +22 new unique (total unique: 8357, available: 668)
+2026-02-02 14:38:15,181 - INFO -   [Page 5] Fetched 100 papers, +32 new unique (total unique: 8389, available: 667)
+2026-02-02 14:38:19,355 - INFO -   [Page 6] Fetched 100 papers, +45 new unique (total unique: 8434, available: 668)
+2026-02-02 14:38:22,867 - INFO -   [Page 7] Fetched 68 papers, +64 new unique (total unique: 8498, available: 668)
+2026-02-02 14:38:22,867 - INFO -   Query complete: fetched 668 papers, 189 new unique added
+2026-02-02 14:38:22,868 - INFO -   Total unique papers so far: 8498
+2026-02-02 14:38:24,880 - INFO - 
+[Query 16/72] Processing: 'REBCO PLD multilayer films'
+2026-02-02 14:38:24,880 - INFO - Searching for: 'REBCO PLD multilayer films'
+2026-02-02 14:38:24,880 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:38:26,394 - INFO -   [Page 1] Fetched 38 papers, +29 new unique (total unique: 8527, available: 38)
+2026-02-02 14:38:26,394 - INFO -   Query complete: fetched 38 papers, 29 new unique added
+2026-02-02 14:38:26,396 - INFO -   Total unique papers so far: 8527
+2026-02-02 14:38:28,402 - INFO - 
+[Query 17/72] Processing: 'high-field REBCO magnets'
+2026-02-02 14:38:28,402 - INFO - Searching for: 'high-field REBCO magnets'
+2026-02-02 14:38:28,402 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:38:31,049 - INFO -   [Page 1] Fetched 100 papers, +34 new unique (total unique: 8561, available: 4812)
+2026-02-02 14:38:35,404 - INFO -   [Page 2] Fetched 100 papers, +73 new unique (total unique: 8634, available: 4812)
+2026-02-02 14:38:40,519 - INFO -   [Page 3] Fetched 100 papers, +69 new unique (total unique: 8703, available: 4812)
+2026-02-02 14:38:45,517 - INFO -   [Page 4] Fetched 100 papers, +72 new unique (total unique: 8775, available: 4812)
+2026-02-02 14:38:50,112 - INFO -   [Page 5] Fetched 100 papers, +88 new unique (total unique: 8863, available: 4812)
+2026-02-02 14:38:54,762 - INFO -   [Page 6] Fetched 100 papers, +84 new unique (total unique: 8947, available: 4812)
+2026-02-02 14:38:59,510 - INFO -   [Page 7] Fetched 100 papers, +84 new unique (total unique: 9031, available: 4812)
+2026-02-02 14:39:04,236 - INFO -   [Page 8] Fetched 100 papers, +91 new unique (total unique: 9122, available: 4812)
+2026-02-02 14:39:08,858 - INFO -   [Page 9] Fetched 100 papers, +90 new unique (total unique: 9212, available: 4812)
+2026-02-02 14:39:13,585 - INFO -   [Page 10] Fetched 100 papers, +89 new unique (total unique: 9301, available: 4812)
+2026-02-02 14:39:13,585 - INFO -   Query complete: fetched 1000 papers, 774 new unique added
+2026-02-02 14:39:13,586 - INFO -   Total unique papers so far: 9301
+2026-02-02 14:39:15,591 - INFO - 
+[Query 18/72] Processing: 'REBCO vortex pinning'
+2026-02-02 14:39:15,591 - INFO - Searching for: 'REBCO vortex pinning'
+2026-02-02 14:39:15,592 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:39:17,942 - INFO -   [Page 1] Fetched 100 papers, +42 new unique (total unique: 9343, available: 1521)
+2026-02-02 14:39:23,683 - INFO -   [Page 2] Fetched 100 papers, +49 new unique (total unique: 9392, available: 1521)
+2026-02-02 14:39:28,073 - INFO -   [Page 3] Fetched 100 papers, +45 new unique (total unique: 9437, available: 1521)
+2026-02-02 14:39:32,548 - INFO -   [Page 4] Fetched 100 papers, +61 new unique (total unique: 9498, available: 1521)
+2026-02-02 14:39:36,986 - INFO -   [Page 5] Fetched 100 papers, +49 new unique (total unique: 9547, available: 1521)
+2026-02-02 14:39:41,351 - INFO -   [Page 6] Fetched 100 papers, +68 new unique (total unique: 9615, available: 1521)
+2026-02-02 14:39:44,877 - INFO -   [Page 7] Fetched 100 papers, +71 new unique (total unique: 9686, available: 1521)
+2026-02-02 14:39:49,630 - INFO -   [Page 8] Fetched 100 papers, +69 new unique (total unique: 9755, available: 1521)
+2026-02-02 14:39:53,959 - INFO -   [Page 9] Fetched 100 papers, +70 new unique (total unique: 9825, available: 1521)
+2026-02-02 14:39:58,602 - INFO -   [Page 10] Fetched 100 papers, +74 new unique (total unique: 9899, available: 1521)
+2026-02-02 14:39:58,602 - INFO -   Query complete: fetched 1000 papers, 598 new unique added
+2026-02-02 14:39:58,604 - INFO -   Total unique papers so far: 9899
+2026-02-02 14:40:00,617 - INFO - 
+[Query 19/72] Processing: 'YBCO artificial pinning'
+2026-02-02 14:40:00,617 - INFO - Searching for: 'YBCO artificial pinning'
+2026-02-02 14:40:00,618 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:40:03,701 - INFO -   [Page 1] Fetched 100 papers, +14 new unique (total unique: 9913, available: 960)
+2026-02-02 14:40:08,257 - INFO -   [Page 2] Fetched 100 papers, +55 new unique (total unique: 9968, available: 960)
+2026-02-02 14:40:12,821 - INFO -   [Page 3] Fetched 100 papers, +55 new unique (total unique: 10023, available: 960)
+2026-02-02 14:40:17,563 - INFO -   [Page 4] Fetched 100 papers, +48 new unique (total unique: 10071, available: 960)
+2026-02-02 14:40:22,402 - INFO -   [Page 5] Fetched 100 papers, +54 new unique (total unique: 10125, available: 960)
+2026-02-02 14:40:27,406 - INFO -   [Page 6] Fetched 100 papers, +63 new unique (total unique: 10188, available: 960)
+2026-02-02 14:40:31,938 - INFO -   [Page 7] Fetched 100 papers, +58 new unique (total unique: 10246, available: 960)
+2026-02-02 14:40:36,216 - INFO -   [Page 8] Fetched 100 papers, +60 new unique (total unique: 10306, available: 960)
+2026-02-02 14:40:40,451 - INFO -   [Page 9] Fetched 100 papers, +78 new unique (total unique: 10384, available: 960)
+2026-02-02 14:40:44,679 - INFO -   [Page 10] Fetched 60 papers, +48 new unique (total unique: 10432, available: 960)
+2026-02-02 14:40:44,680 - INFO -   Query complete: fetched 960 papers, 533 new unique added
+2026-02-02 14:40:44,682 - INFO -   Total unique papers so far: 10432
+2026-02-02 14:40:46,687 - INFO - 
+[Query 20/72] Processing: 'REBCO critical current Jc'
+2026-02-02 14:40:46,687 - INFO - Searching for: 'REBCO critical current Jc'
+2026-02-02 14:40:46,688 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:40:49,660 - INFO -   [Page 1] Fetched 100 papers, +30 new unique (total unique: 10462, available: 1181)
+2026-02-02 14:40:54,565 - INFO -   [Page 2] Fetched 100 papers, +41 new unique (total unique: 10503, available: 1181)
+2026-02-02 14:40:59,148 - INFO -   [Page 3] Fetched 100 papers, +42 new unique (total unique: 10545, available: 1181)
+2026-02-02 14:41:04,902 - INFO -   [Page 4] Fetched 100 papers, +47 new unique (total unique: 10592, available: 1181)
+2026-02-02 14:41:09,099 - INFO -   [Page 5] Fetched 100 papers, +45 new unique (total unique: 10637, available: 1181)
+2026-02-02 14:41:13,764 - INFO -   [Page 6] Fetched 100 papers, +46 new unique (total unique: 10683, available: 1181)
+2026-02-02 14:41:18,046 - INFO -   [Page 7] Fetched 100 papers, +49 new unique (total unique: 10732, available: 1181)
+2026-02-02 14:41:22,289 - INFO -   [Page 8] Fetched 100 papers, +54 new unique (total unique: 10786, available: 1181)
+2026-02-02 14:41:27,229 - INFO -   [Page 9] Fetched 100 papers, +64 new unique (total unique: 10850, available: 1181)
+2026-02-02 14:41:31,501 - INFO -   [Page 10] Fetched 100 papers, +66 new unique (total unique: 10916, available: 1181)
+2026-02-02 14:41:31,501 - INFO -   Query complete: fetched 1000 papers, 484 new unique added
+2026-02-02 14:41:31,503 - INFO -   Total unique papers so far: 10916
+2026-02-02 14:41:33,504 - INFO - 
+[Query 21/72] Processing: 'GdYBCO coated conductors'
+2026-02-02 14:41:33,504 - INFO - Searching for: 'GdYBCO coated conductors'
+2026-02-02 14:41:33,504 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:41:36,485 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:41:40,815 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:41:45,361 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:41:49,433 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:41:53,732 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:41:58,418 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:42:03,046 - INFO -   [Page 7] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:42:07,653 - INFO -   [Page 8] Fetched 100 papers, +0 new unique (total unique: 10916, available: 1026)
+2026-02-02 14:42:12,144 - INFO -   [Page 9] Fetched 100 papers, +1 new unique (total unique: 10917, available: 1026)
+2026-02-02 14:42:17,323 - INFO -   [Page 10] Fetched 100 papers, +1 new unique (total unique: 10918, available: 1026)
+2026-02-02 14:42:17,323 - INFO -   Query complete: fetched 1000 papers, 2 new unique added
+2026-02-02 14:42:17,325 - INFO -   Total unique papers so far: 10918
+2026-02-02 14:42:19,336 - INFO - 
+[Query 22/72] Processing: 'REBCO vortex dynamics'
+2026-02-02 14:42:19,336 - INFO - Searching for: 'REBCO vortex dynamics'
+2026-02-02 14:42:19,336 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:42:21,717 - INFO -   [Page 1] Fetched 100 papers, +88 new unique (total unique: 11006, available: 6183)
+2026-02-02 14:42:26,276 - INFO -   [Page 2] Fetched 100 papers, +82 new unique (total unique: 11088, available: 6183)
+2026-02-02 14:42:30,972 - INFO -   [Page 3] Fetched 100 papers, +86 new unique (total unique: 11174, available: 6183)
+2026-02-02 14:42:35,536 - INFO -   [Page 4] Fetched 100 papers, +92 new unique (total unique: 11266, available: 6183)
+2026-02-02 14:42:40,024 - INFO -   [Page 5] Fetched 100 papers, +90 new unique (total unique: 11356, available: 6183)
+2026-02-02 14:42:43,985 - INFO -   [Page 6] Fetched 100 papers, +91 new unique (total unique: 11447, available: 6183)
+2026-02-02 14:42:48,418 - INFO -   [Page 7] Fetched 100 papers, +89 new unique (total unique: 11536, available: 6183)
+2026-02-02 14:42:52,781 - INFO -   [Page 8] Fetched 100 papers, +86 new unique (total unique: 11622, available: 6183)
+2026-02-02 14:42:57,280 - INFO -   [Page 9] Fetched 100 papers, +93 new unique (total unique: 11715, available: 6183)
+2026-02-02 14:43:01,427 - INFO -   [Page 10] Fetched 100 papers, +91 new unique (total unique: 11806, available: 6183)
+2026-02-02 14:43:01,428 - INFO -   Query complete: fetched 1000 papers, 888 new unique added
+2026-02-02 14:43:01,431 - INFO -   Total unique papers so far: 11806
+2026-02-02 14:43:03,446 - INFO - 
+[Query 23/72] Processing: 'YBCO flux creep'
+2026-02-02 14:43:03,446 - INFO - Searching for: 'YBCO flux creep'
+2026-02-02 14:43:03,446 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:43:05,924 - INFO -   [Page 1] Fetched 100 papers, +47 new unique (total unique: 11853, available: 626)
+2026-02-02 14:43:12,625 - INFO -   [Page 2] Fetched 100 papers, +62 new unique (total unique: 11915, available: 626)
+2026-02-02 14:43:18,491 - INFO -   [Page 3] Fetched 100 papers, +67 new unique (total unique: 11982, available: 626)
+2026-02-02 14:43:24,211 - INFO -   [Page 4] Fetched 100 papers, +64 new unique (total unique: 12046, available: 626)
+2026-02-02 14:43:29,832 - INFO -   [Page 5] Fetched 100 papers, +68 new unique (total unique: 12114, available: 626)
+2026-02-02 14:43:35,718 - INFO -   [Page 6] Fetched 100 papers, +64 new unique (total unique: 12178, available: 626)
+2026-02-02 14:43:40,334 - INFO -   [Page 7] Fetched 26 papers, +16 new unique (total unique: 12194, available: 626)
+2026-02-02 14:43:40,335 - INFO -   Query complete: fetched 626 papers, 388 new unique added
+2026-02-02 14:43:40,336 - INFO -   Total unique papers so far: 12194
+2026-02-02 14:43:42,345 - INFO - 
+[Query 24/72] Processing: 'REBCO critical temperature Tc'
+2026-02-02 14:43:42,345 - INFO - Searching for: 'REBCO critical temperature Tc'
+2026-02-02 14:43:42,345 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:43:46,784 - INFO -   [Page 1] Fetched 100 papers, +68 new unique (total unique: 12262, available: 3244)
+2026-02-02 14:43:53,062 - INFO -   [Page 2] Fetched 100 papers, +73 new unique (total unique: 12335, available: 3244)
+2026-02-02 14:43:58,790 - INFO -   [Page 3] Fetched 100 papers, +78 new unique (total unique: 12413, available: 3244)
+2026-02-02 14:44:04,646 - INFO -   [Page 4] Fetched 100 papers, +80 new unique (total unique: 12493, available: 3244)
+2026-02-02 14:44:10,989 - INFO -   [Page 5] Fetched 100 papers, +78 new unique (total unique: 12571, available: 3244)
+2026-02-02 14:44:15,811 - INFO -   [Page 6] Fetched 100 papers, +88 new unique (total unique: 12659, available: 3244)
+2026-02-02 14:44:21,231 - INFO -   [Page 7] Fetched 100 papers, +89 new unique (total unique: 12748, available: 3244)
+2026-02-02 14:44:26,447 - INFO -   [Page 8] Fetched 100 papers, +86 new unique (total unique: 12834, available: 3244)
+2026-02-02 14:44:31,806 - INFO -   [Page 9] Fetched 100 papers, +83 new unique (total unique: 12917, available: 3244)
+2026-02-02 14:44:36,734 - INFO -   [Page 10] Fetched 100 papers, +90 new unique (total unique: 13007, available: 3244)
+2026-02-02 14:44:36,734 - INFO -   Query complete: fetched 1000 papers, 813 new unique added
+2026-02-02 14:44:36,736 - INFO -   Total unique papers so far: 13007
+2026-02-02 14:44:38,750 - INFO - 
+[Query 25/72] Processing: 'REBCO thin film pinning'
+2026-02-02 14:44:38,750 - INFO - Searching for: 'REBCO thin film pinning'
+2026-02-02 14:44:38,750 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:44:42,606 - INFO -   [Page 1] Fetched 100 papers, +45 new unique (total unique: 13052, available: 1012)
+2026-02-02 14:44:48,301 - INFO -   [Page 2] Fetched 100 papers, +51 new unique (total unique: 13103, available: 1012)
+2026-02-02 14:44:53,513 - INFO -   [Page 3] Fetched 100 papers, +55 new unique (total unique: 13158, available: 1012)
+2026-02-02 14:45:00,022 - INFO -   [Page 4] Fetched 100 papers, +50 new unique (total unique: 13208, available: 1012)
+2026-02-02 14:45:05,456 - INFO -   [Page 5] Fetched 100 papers, +58 new unique (total unique: 13266, available: 1012)
+2026-02-02 14:45:11,931 - INFO -   [Page 6] Fetched 100 papers, +61 new unique (total unique: 13327, available: 1012)
+2026-02-02 14:45:17,492 - INFO -   [Page 7] Fetched 100 papers, +64 new unique (total unique: 13391, available: 1012)
+2026-02-02 14:45:23,101 - INFO -   [Page 8] Fetched 100 papers, +72 new unique (total unique: 13463, available: 1012)
+2026-02-02 14:45:28,768 - INFO -   [Page 9] Fetched 100 papers, +70 new unique (total unique: 13533, available: 1012)
+2026-02-02 14:45:34,613 - INFO -   [Page 10] Fetched 100 papers, +63 new unique (total unique: 13596, available: 1012)
+2026-02-02 14:45:34,613 - INFO -   Query complete: fetched 1000 papers, 589 new unique added
+2026-02-02 14:45:34,614 - INFO -   Total unique papers so far: 13596
+2026-02-02 14:45:36,622 - INFO - 
+[Query 26/72] Processing: 'GdBCO multilayer films'
+2026-02-02 14:45:36,623 - INFO - Searching for: 'GdBCO multilayer films'
+2026-02-02 14:45:36,623 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:45:40,512 - INFO -   [Page 1] Fetched 100 papers, +3 new unique (total unique: 13599, available: 5492)
+2026-02-02 14:45:46,530 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 13599, available: 5492)
+2026-02-02 14:45:52,183 - INFO -   [Page 3] Fetched 100 papers, +1 new unique (total unique: 13600, available: 5492)
+2026-02-02 14:45:57,959 - INFO -   [Page 4] Fetched 100 papers, +2 new unique (total unique: 13602, available: 5492)
+2026-02-02 14:46:03,516 - INFO -   [Page 5] Fetched 100 papers, +2 new unique (total unique: 13604, available: 5492)
+2026-02-02 14:46:09,695 - INFO -   [Page 6] Fetched 100 papers, +3 new unique (total unique: 13607, available: 5492)
+2026-02-02 14:46:15,386 - INFO -   [Page 7] Fetched 100 papers, +1 new unique (total unique: 13608, available: 5492)
+2026-02-02 14:46:21,401 - INFO -   [Page 8] Fetched 100 papers, +3 new unique (total unique: 13611, available: 5492)
+2026-02-02 14:46:26,752 - INFO -   [Page 9] Fetched 100 papers, +5 new unique (total unique: 13616, available: 5492)
+2026-02-02 14:46:32,342 - INFO -   [Page 10] Fetched 100 papers, +2 new unique (total unique: 13618, available: 5492)
+2026-02-02 14:46:32,343 - INFO -   Query complete: fetched 1000 papers, 22 new unique added
+2026-02-02 14:46:32,344 - INFO -   Total unique papers so far: 13618
+2026-02-02 14:46:34,351 - INFO - 
+[Query 27/72] Processing: 'REBCO flux pinning anisotropy'
+2026-02-02 14:46:34,351 - INFO - Searching for: 'REBCO flux pinning anisotropy'
+2026-02-02 14:46:34,351 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:46:37,470 - INFO -   [Page 1] Fetched 87 papers, +16 new unique (total unique: 13634, available: 87)
+2026-02-02 14:46:37,470 - INFO -   Query complete: fetched 87 papers, 16 new unique added
+2026-02-02 14:46:37,473 - INFO -   Total unique papers so far: 13634
+2026-02-02 14:46:39,476 - INFO - 
+[Query 28/72] Processing: 'SmBCO artificial pinning'
+2026-02-02 14:46:39,476 - INFO - Searching for: 'SmBCO artificial pinning'
+2026-02-02 14:46:39,476 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:46:43,734 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 13634, available: 754)
+2026-02-02 14:46:49,323 - INFO -   [Page 2] Fetched 100 papers, +3 new unique (total unique: 13637, available: 754)
+2026-02-02 14:46:54,876 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:00,556 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:06,280 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:11,807 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:16,357 - INFO -   [Page 7] Fetched 100 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:19,947 - INFO -   [Page 8] Fetched 54 papers, +0 new unique (total unique: 13637, available: 754)
+2026-02-02 14:47:19,947 - INFO -   Query complete: fetched 754 papers, 3 new unique added
+2026-02-02 14:47:19,948 - INFO -   Total unique papers so far: 13637
+2026-02-02 14:47:21,956 - INFO - 
+[Query 29/72] Processing: 'REBCO coated conductor Jc'
+2026-02-02 14:47:21,956 - INFO - Searching for: 'REBCO coated conductor Jc'
+2026-02-02 14:47:21,956 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:47:24,526 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 13637, available: 229)
+2026-02-02 14:47:28,252 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 13637, available: 229)
+2026-02-02 14:47:32,247 - INFO -   [Page 3] Fetched 29 papers, +0 new unique (total unique: 13637, available: 229)
+2026-02-02 14:47:32,247 - INFO -   Query complete: fetched 229 papers, 0 new unique added
+2026-02-02 14:47:32,250 - INFO -   Total unique papers so far: 13637
+2026-02-02 14:47:34,265 - INFO - 
+[Query 30/72] Processing: 'REBCO pinning force maximum'
+2026-02-02 14:47:34,265 - INFO - Searching for: 'REBCO pinning force maximum'
+2026-02-02 14:47:34,265 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:47:36,652 - INFO -   [Page 1] Fetched 100 papers, +40 new unique (total unique: 13677, available: 244)
+2026-02-02 14:47:41,375 - INFO -   [Page 2] Fetched 100 papers, +59 new unique (total unique: 13736, available: 244)
+2026-02-02 14:47:46,194 - INFO -   [Page 3] Fetched 44 papers, +30 new unique (total unique: 13766, available: 244)
+2026-02-02 14:47:46,195 - INFO -   Query complete: fetched 244 papers, 129 new unique added
+2026-02-02 14:47:46,196 - INFO -   Total unique papers so far: 13766
+2026-02-02 14:47:48,208 - INFO - 
+[Query 31/72] Processing: 'REBCO vortex glass'
+2026-02-02 14:47:48,208 - INFO - Searching for: 'REBCO vortex glass'
+2026-02-02 14:47:48,208 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:47:50,459 - INFO -   [Page 1] Fetched 100 papers, +85 new unique (total unique: 13851, available: 467)
+2026-02-02 14:47:54,762 - INFO -   [Page 2] Fetched 100 papers, +65 new unique (total unique: 13916, available: 467)
+2026-02-02 14:47:59,057 - INFO -   [Page 3] Fetched 100 papers, +69 new unique (total unique: 13985, available: 467)
+2026-02-02 14:48:03,701 - INFO -   [Page 4] Fetched 100 papers, +87 new unique (total unique: 14072, available: 467)
+2026-02-02 14:48:07,731 - INFO -   [Page 5] Fetched 67 papers, +57 new unique (total unique: 14129, available: 467)
+2026-02-02 14:48:07,731 - INFO -   Query complete: fetched 467 papers, 363 new unique added
+2026-02-02 14:48:07,732 - INFO -   Total unique papers so far: 14129
+2026-02-02 14:48:09,736 - INFO - 
+[Query 32/72] Processing: 'YBCO flux pinning'
+2026-02-02 14:48:09,736 - INFO - Searching for: 'YBCO flux pinning'
+2026-02-02 14:48:09,736 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:48:12,418 - INFO -   [Page 1] Fetched 100 papers, +5 new unique (total unique: 14134, available: 1789)
+2026-02-02 14:48:16,510 - INFO -   [Page 2] Fetched 100 papers, +14 new unique (total unique: 14148, available: 1789)
+2026-02-02 14:48:20,980 - INFO -   [Page 3] Fetched 100 papers, +18 new unique (total unique: 14166, available: 1789)
+2026-02-02 14:48:25,146 - INFO -   [Page 4] Fetched 100 papers, +14 new unique (total unique: 14180, available: 1789)
+2026-02-02 14:48:29,728 - INFO -   [Page 5] Fetched 100 papers, +23 new unique (total unique: 14203, available: 1789)
+2026-02-02 14:48:33,935 - INFO -   [Page 6] Fetched 100 papers, +26 new unique (total unique: 14229, available: 1789)
+2026-02-02 14:49:06,083 - ERROR - Request error: HTTPSConnectionPool(host='api.semanticscholar.org', port=443): Max retries exceeded with url: /graph/v1/paper/search?query=YBCO+flux+pinning&fields=paperId%2CcorpusId%2CexternalIds%2Curl%2Ctitle%2Cabstract%2Cvenue%2CpublicationVenue%2Cyear%2CreferenceCount%2CcitationCount%2CinfluentialCitationCount%2CisOpenAccess%2CopenAccessPdf%2CfieldsOfStudy%2CpublicationTypes%2CpublicationDate%2Cjournal%2CcitationStyles%2Cauthors%2Cauthors.authorId%2Cauthors.name&year=2000-2026&openAccessPdf=&offset=600&limit=100 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)')))
+2026-02-02 14:49:06,084 - INFO -   Query complete: fetched 600 papers, 100 new unique added
+2026-02-02 14:49:06,084 - INFO -   Total unique papers so far: 14229
+2026-02-02 14:49:08,087 - INFO - 
+[Query 33/72] Processing: 'REBCO pinning landscape'
+2026-02-02 14:49:08,087 - INFO - Searching for: 'REBCO pinning landscape'
+2026-02-02 14:49:08,087 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:49:11,371 - INFO -   [Page 1] Fetched 100 papers, +33 new unique (total unique: 14262, available: 446)
+2026-02-02 14:49:16,506 - INFO -   [Page 2] Fetched 100 papers, +59 new unique (total unique: 14321, available: 446)
+2026-02-02 14:49:20,868 - INFO -   [Page 3] Fetched 100 papers, +58 new unique (total unique: 14379, available: 446)
+2026-02-02 14:49:25,186 - INFO -   [Page 4] Fetched 100 papers, +82 new unique (total unique: 14461, available: 446)
+2026-02-02 14:49:29,210 - INFO -   [Page 5] Fetched 46 papers, +36 new unique (total unique: 14497, available: 446)
+2026-02-02 14:49:29,211 - INFO -   Query complete: fetched 446 papers, 268 new unique added
+2026-02-02 14:49:29,213 - INFO -   Total unique papers so far: 14497
+2026-02-02 14:49:31,219 - INFO - 
+[Query 34/72] Processing: 'BZO nanorod REBCO'
+2026-02-02 14:49:31,219 - INFO - Searching for: 'BZO nanorod REBCO'
+2026-02-02 14:49:31,219 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:49:33,634 - INFO -   [Page 1] Fetched 30 papers, +4 new unique (total unique: 14501, available: 30)
+2026-02-02 14:49:33,634 - INFO -   Query complete: fetched 30 papers, 4 new unique added
+2026-02-02 14:49:33,636 - INFO -   Total unique papers so far: 14501
+2026-02-02 14:49:35,643 - INFO - 
+[Query 35/72] Processing: 'REBCO coated conductor anisotropy'
+2026-02-02 14:49:35,643 - INFO - Searching for: 'REBCO coated conductor anisotropy'
+2026-02-02 14:49:35,644 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:49:37,819 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 14501, available: 166)
+2026-02-02 14:49:41,861 - INFO -   [Page 2] Fetched 66 papers, +0 new unique (total unique: 14501, available: 166)
+2026-02-02 14:49:41,861 - INFO -   Query complete: fetched 166 papers, 0 new unique added
+2026-02-02 14:49:41,862 - INFO -   Total unique papers so far: 14501
+2026-02-02 14:49:43,868 - INFO - 
+[Query 36/72] Processing: 'REBCO multilayer pinning'
+2026-02-02 14:49:43,868 - INFO - Searching for: 'REBCO multilayer pinning'
+2026-02-02 14:49:43,869 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:49:45,353 - INFO -   [Page 1] Fetched 100 papers, +39 new unique (total unique: 14540, available: 331)
+2026-02-02 14:49:49,250 - INFO -   [Page 2] Fetched 100 papers, +52 new unique (total unique: 14592, available: 331)
+2026-02-02 14:49:54,335 - INFO -   [Page 3] Fetched 100 papers, +67 new unique (total unique: 14659, available: 331)
+2026-02-02 14:49:58,199 - INFO -   [Page 4] Fetched 31 papers, +23 new unique (total unique: 14682, available: 331)
+2026-02-02 14:49:58,199 - INFO -   Query complete: fetched 331 papers, 181 new unique added
+2026-02-02 14:49:58,200 - INFO -   Total unique papers so far: 14682
+2026-02-02 14:50:00,210 - INFO - 
+[Query 37/72] Processing: 'REBCO flux creep activation'
+2026-02-02 14:50:00,210 - INFO - Searching for: 'REBCO flux creep activation'
+2026-02-02 14:50:00,210 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:50:01,964 - INFO -   [Page 1] Fetched 73 papers, +0 new unique (total unique: 14682, available: 73)
+2026-02-02 14:50:01,964 - INFO -   Query complete: fetched 73 papers, 0 new unique added
+2026-02-02 14:50:01,965 - INFO -   Total unique papers so far: 14682
+2026-02-02 14:50:03,980 - INFO - 
+[Query 38/72] Processing: 'GdBCO pinning force'
+2026-02-02 14:50:03,980 - INFO - Searching for: 'GdBCO pinning force'
+2026-02-02 14:50:03,981 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:50:06,826 - INFO -   [Page 1] Fetched 100 papers, +10 new unique (total unique: 14692, available: 2227)
+2026-02-02 14:50:10,959 - INFO -   [Page 2] Fetched 100 papers, +20 new unique (total unique: 14712, available: 2227)
+2026-02-02 14:50:14,864 - INFO -   [Page 3] Fetched 100 papers, +13 new unique (total unique: 14725, available: 2227)
+2026-02-02 14:50:18,909 - INFO -   [Page 4] Fetched 100 papers, +27 new unique (total unique: 14752, available: 2227)
+2026-02-02 14:50:23,554 - INFO -   [Page 5] Fetched 100 papers, +33 new unique (total unique: 14785, available: 2227)
+2026-02-02 14:50:27,908 - INFO -   [Page 6] Fetched 100 papers, +41 new unique (total unique: 14826, available: 2227)
+2026-02-02 14:50:32,669 - INFO -   [Page 7] Fetched 100 papers, +35 new unique (total unique: 14861, available: 2227)
+2026-02-02 14:50:36,290 - INFO -   [Page 8] Fetched 100 papers, +44 new unique (total unique: 14905, available: 2227)
+2026-02-02 14:50:40,822 - INFO -   [Page 9] Fetched 100 papers, +47 new unique (total unique: 14952, available: 2227)
+2026-02-02 14:50:45,333 - INFO -   [Page 10] Fetched 100 papers, +45 new unique (total unique: 14997, available: 2227)
+2026-02-02 14:50:45,333 - INFO -   Query complete: fetched 1000 papers, 315 new unique added
+2026-02-02 14:50:45,334 - INFO -   Total unique papers so far: 14997
+2026-02-02 14:50:47,336 - INFO - 
+[Query 39/72] Processing: 'REBCO vortex lattice'
+2026-02-02 14:50:47,336 - INFO - Searching for: 'REBCO vortex lattice'
+2026-02-02 14:50:47,336 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:50:50,935 - INFO -   [Page 1] Fetched 100 papers, +84 new unique (total unique: 15081, available: 2814)
+2026-02-02 14:50:55,403 - INFO -   [Page 2] Fetched 100 papers, +71 new unique (total unique: 15152, available: 2814)
+2026-02-02 14:50:59,813 - INFO -   [Page 3] Fetched 100 papers, +75 new unique (total unique: 15227, available: 2814)
+2026-02-02 14:51:04,687 - INFO -   [Page 4] Fetched 100 papers, +77 new unique (total unique: 15304, available: 2814)
+2026-02-02 14:51:08,387 - INFO -   [Page 5] Fetched 100 papers, +70 new unique (total unique: 15374, available: 2814)
+2026-02-02 14:51:12,705 - INFO -   [Page 6] Fetched 100 papers, +76 new unique (total unique: 15450, available: 2814)
+2026-02-02 14:51:17,484 - INFO -   [Page 7] Fetched 100 papers, +69 new unique (total unique: 15519, available: 2814)
+2026-02-02 14:51:22,251 - INFO -   [Page 8] Fetched 100 papers, +79 new unique (total unique: 15598, available: 2814)
+2026-02-02 14:51:28,062 - INFO -   [Page 9] Fetched 100 papers, +75 new unique (total unique: 15673, available: 2814)
+2026-02-02 14:51:33,683 - INFO -   [Page 10] Fetched 100 papers, +82 new unique (total unique: 15755, available: 2814)
+2026-02-02 14:51:33,683 - INFO -   Query complete: fetched 1000 papers, 758 new unique added
+2026-02-02 14:51:33,685 - INFO -   Total unique papers so far: 15755
+2026-02-02 14:51:35,691 - INFO - 
+[Query 40/72] Processing: 'YBCO artificial pinning centers'
+2026-02-02 14:51:35,691 - INFO - Searching for: 'YBCO artificial pinning centers'
+2026-02-02 14:51:35,691 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:51:39,221 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 15755, available: 167)
+2026-02-02 14:51:45,027 - INFO -   [Page 2] Fetched 67 papers, +0 new unique (total unique: 15755, available: 167)
+2026-02-02 14:51:45,027 - INFO -   Query complete: fetched 167 papers, 0 new unique added
+2026-02-02 14:51:45,029 - INFO -   Total unique papers so far: 15755
+2026-02-02 14:51:47,032 - INFO - 
+[Query 41/72] Processing: 'REBCO vortex liquid'
+2026-02-02 14:51:47,032 - INFO - Searching for: 'REBCO vortex liquid'
+2026-02-02 14:51:47,032 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:51:50,949 - INFO -   [Page 1] Fetched 100 papers, +83 new unique (total unique: 15838, available: 1964)
+2026-02-02 14:51:56,821 - INFO -   [Page 2] Fetched 100 papers, +75 new unique (total unique: 15913, available: 1964)
+2026-02-02 14:52:02,643 - INFO -   [Page 3] Fetched 100 papers, +65 new unique (total unique: 15978, available: 1964)
+2026-02-02 14:52:08,949 - INFO -   [Page 4] Fetched 100 papers, +77 new unique (total unique: 16055, available: 1964)
+2026-02-02 14:52:15,237 - INFO -   [Page 5] Fetched 100 papers, +84 new unique (total unique: 16139, available: 1964)
+2026-02-02 14:52:21,656 - INFO -   [Page 6] Fetched 100 papers, +71 new unique (total unique: 16210, available: 1964)
+2026-02-02 14:52:27,538 - INFO -   [Page 7] Fetched 100 papers, +61 new unique (total unique: 16271, available: 1964)
+2026-02-02 14:52:32,827 - INFO -   [Page 8] Fetched 100 papers, +75 new unique (total unique: 16346, available: 1964)
+2026-02-02 14:52:38,035 - INFO -   [Page 9] Fetched 100 papers, +86 new unique (total unique: 16432, available: 1964)
+2026-02-02 14:52:43,359 - INFO -   [Page 10] Fetched 100 papers, +82 new unique (total unique: 16514, available: 1964)
+2026-02-02 14:52:43,359 - INFO -   Query complete: fetched 1000 papers, 759 new unique added
+2026-02-02 14:52:43,361 - INFO -   Total unique papers so far: 16514
+2026-02-02 14:52:45,372 - INFO - 
+[Query 42/72] Processing: 'YBCO flux pinning anisotropy'
+2026-02-02 14:52:45,372 - INFO - Searching for: 'YBCO flux pinning anisotropy'
+2026-02-02 14:52:45,372 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:52:49,854 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 16514, available: 180)
+2026-02-02 14:52:54,145 - INFO -   [Page 2] Fetched 80 papers, +0 new unique (total unique: 16514, available: 180)
+2026-02-02 14:52:54,146 - INFO -   Query complete: fetched 180 papers, 0 new unique added
+2026-02-02 14:52:54,147 - INFO -   Total unique papers so far: 16514
+2026-02-02 14:52:56,153 - INFO - 
+[Query 43/72] Processing: 'REBCO pinning force anisotropy'
+2026-02-02 14:52:56,153 - INFO - Searching for: 'REBCO pinning force anisotropy'
+2026-02-02 14:52:56,154 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:52:59,955 - INFO -   [Page 1] Fetched 96 papers, +11 new unique (total unique: 16525, available: 96)
+2026-02-02 14:52:59,955 - INFO -   Query complete: fetched 96 papers, 11 new unique added
+2026-02-02 14:52:59,956 - INFO -   Total unique papers so far: 16525
+2026-02-02 14:53:01,965 - INFO - 
+[Query 44/72] Processing: 'BHO nanoparticle pinning'
+2026-02-02 14:53:01,965 - INFO - Searching for: 'BHO nanoparticle pinning'
+2026-02-02 14:53:01,965 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:53:04,898 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:11,824 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:16,903 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:22,060 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:27,443 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:32,487 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:37,740 - INFO -   [Page 7] Fetched 54 papers, +0 new unique (total unique: 16525, available: 654)
+2026-02-02 14:53:37,740 - INFO -   Query complete: fetched 654 papers, 0 new unique added
+2026-02-02 14:53:37,742 - INFO -   Total unique papers so far: 16525
+2026-02-02 14:53:39,751 - INFO - 
+[Query 45/72] Processing: 'REBCO coated conductor strain'
+2026-02-02 14:53:39,751 - INFO - Searching for: 'REBCO coated conductor strain'
+2026-02-02 14:53:39,751 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:53:43,515 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 16525, available: 200)
+2026-02-02 14:53:48,759 - INFO -   [Page 2] Fetched 100 papers, +3 new unique (total unique: 16528, available: 200)
+2026-02-02 14:53:48,759 - INFO -   Query complete: fetched 200 papers, 3 new unique added
+2026-02-02 14:53:48,762 - INFO -   Total unique papers so far: 16528
+2026-02-02 14:53:50,763 - INFO - 
+[Query 46/72] Processing: 'REBCO vortex phase diagram'
+2026-02-02 14:53:50,763 - INFO - Searching for: 'REBCO vortex phase diagram'
+2026-02-02 14:53:50,763 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:53:53,697 - INFO -   [Page 1] Fetched 100 papers, +53 new unique (total unique: 16581, available: 668)
+2026-02-02 14:53:58,711 - INFO -   [Page 2] Fetched 100 papers, +56 new unique (total unique: 16637, available: 668)
+2026-02-02 14:54:04,955 - INFO -   [Page 3] Fetched 100 papers, +48 new unique (total unique: 16685, available: 668)
+2026-02-02 14:54:13,377 - INFO -   [Page 4] Fetched 100 papers, +50 new unique (total unique: 16735, available: 668)
+2026-02-02 14:54:18,377 - INFO -   [Page 5] Fetched 100 papers, +69 new unique (total unique: 16804, available: 668)
+2026-02-02 14:54:23,783 - INFO -   [Page 6] Fetched 100 papers, +84 new unique (total unique: 16888, available: 668)
+2026-02-02 14:54:28,665 - INFO -   [Page 7] Fetched 68 papers, +45 new unique (total unique: 16933, available: 668)
+2026-02-02 14:54:28,666 - INFO -   Query complete: fetched 668 papers, 405 new unique added
+2026-02-02 14:54:28,667 - INFO -   Total unique papers so far: 16933
+2026-02-02 14:54:30,677 - INFO - 
+[Query 47/72] Processing: 'YBCO multilayer pinning'
+2026-02-02 14:54:30,677 - INFO - Searching for: 'YBCO multilayer pinning'
+2026-02-02 14:54:30,678 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:54:34,250 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 16933, available: 535)
+2026-02-02 14:54:39,288 - INFO -   [Page 2] Fetched 100 papers, +5 new unique (total unique: 16938, available: 535)
+2026-02-02 14:54:44,485 - INFO -   [Page 3] Fetched 100 papers, +7 new unique (total unique: 16945, available: 535)
+2026-02-02 14:54:49,270 - INFO -   [Page 4] Fetched 100 papers, +5 new unique (total unique: 16950, available: 535)
+2026-02-02 14:54:54,472 - INFO -   [Page 5] Fetched 100 papers, +5 new unique (total unique: 16955, available: 535)
+2026-02-02 14:54:58,628 - INFO -   [Page 6] Fetched 35 papers, +1 new unique (total unique: 16956, available: 535)
+2026-02-02 14:54:58,629 - INFO -   Query complete: fetched 535 papers, 23 new unique added
+2026-02-02 14:54:58,630 - INFO -   Total unique papers so far: 16956
+2026-02-02 14:55:00,645 - INFO - 
+[Query 48/72] Processing: 'REBCO flux pinning crossover'
+2026-02-02 14:55:00,645 - INFO - Searching for: 'REBCO flux pinning crossover'
+2026-02-02 14:55:00,645 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:55:03,583 - INFO -   [Page 1] Fetched 76 papers, +9 new unique (total unique: 16965, available: 76)
+2026-02-02 14:55:03,583 - INFO -   Query complete: fetched 76 papers, 9 new unique added
+2026-02-02 14:55:03,585 - INFO -   Total unique papers so far: 16965
+2026-02-02 14:55:05,599 - INFO - 
+[Query 49/72] Processing: 'GdBCO artificial pinning'
+2026-02-02 14:55:05,599 - INFO - Searching for: 'GdBCO artificial pinning'
+2026-02-02 14:55:05,599 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:55:09,720 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:14,956 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:20,086 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:25,540 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:31,229 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:36,736 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:43,437 - INFO -   [Page 7] Fetched 100 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:49,096 - INFO -   [Page 8] Fetched 62 papers, +0 new unique (total unique: 16965, available: 762)
+2026-02-02 14:55:49,096 - INFO -   Query complete: fetched 762 papers, 0 new unique added
+2026-02-02 14:55:49,097 - INFO -   Total unique papers so far: 16965
+2026-02-02 14:55:51,103 - INFO - 
+[Query 50/72] Processing: 'REBCO pinning center density'
+2026-02-02 14:55:51,103 - INFO - Searching for: 'REBCO pinning center density'
+2026-02-02 14:55:51,103 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:55:56,193 - INFO -   [Page 1] Fetched 100 papers, +11 new unique (total unique: 16976, available: 377)
+2026-02-02 14:56:01,877 - INFO -   [Page 2] Fetched 100 papers, +21 new unique (total unique: 16997, available: 377)
+2026-02-02 14:56:07,614 - INFO -   [Page 3] Fetched 100 papers, +37 new unique (total unique: 17034, available: 377)
+2026-02-02 14:56:12,978 - INFO -   [Page 4] Fetched 77 papers, +33 new unique (total unique: 17067, available: 377)
+2026-02-02 14:56:12,978 - INFO -   Query complete: fetched 377 papers, 102 new unique added
+2026-02-02 14:56:12,981 - INFO -   Total unique papers so far: 17067
+2026-02-02 14:56:14,982 - INFO - 
+[Query 51/72] Processing: 'REBCO vortex pinning anisotropy'
+2026-02-02 14:56:14,982 - INFO - Searching for: 'REBCO vortex pinning anisotropy'
+2026-02-02 14:56:14,983 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:56:18,502 - INFO -   [Page 1] Fetched 100 papers, +6 new unique (total unique: 17073, available: 130)
+2026-02-02 14:56:23,351 - INFO -   [Page 2] Fetched 30 papers, +5 new unique (total unique: 17078, available: 130)
+2026-02-02 14:56:23,351 - INFO -   Query complete: fetched 130 papers, 11 new unique added
+2026-02-02 14:56:23,352 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:56:25,357 - INFO - 
+[Query 52/72] Processing: 'YBCO multilayer pinning centers'
+2026-02-02 14:56:25,357 - INFO - Searching for: 'YBCO multilayer pinning centers'
+2026-02-02 14:56:25,357 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:56:28,928 - INFO -   [Page 1] Fetched 87 papers, +0 new unique (total unique: 17078, available: 87)
+2026-02-02 14:56:28,928 - INFO -   Query complete: fetched 87 papers, 0 new unique added
+2026-02-02 14:56:28,929 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:56:30,933 - INFO - 
+[Query 53/72] Processing: 'GdBCO artificial pinning centers'
+2026-02-02 14:56:30,933 - INFO - Searching for: 'GdBCO artificial pinning centers'
+2026-02-02 14:56:30,934 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:56:34,692 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17078, available: 108)
+2026-02-02 14:56:39,315 - INFO -   [Page 2] Fetched 8 papers, +0 new unique (total unique: 17078, available: 108)
+2026-02-02 14:56:39,315 - INFO -   Query complete: fetched 108 papers, 0 new unique added
+2026-02-02 14:56:39,316 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:56:41,324 - INFO - 
+[Query 54/72] Processing: 'YBCO coated conductor Jc'
+2026-02-02 14:56:41,324 - INFO - Searching for: 'YBCO coated conductor Jc'
+2026-02-02 14:56:41,324 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:56:44,949 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17078, available: 321)
+2026-02-02 14:56:50,549 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 17078, available: 321)
+2026-02-02 14:56:56,931 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 17078, available: 321)
+2026-02-02 14:57:01,195 - INFO -   [Page 4] Fetched 21 papers, +0 new unique (total unique: 17078, available: 321)
+2026-02-02 14:57:01,195 - INFO -   Query complete: fetched 321 papers, 0 new unique added
+2026-02-02 14:57:01,197 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:57:03,212 - INFO - 
+[Query 55/72] Processing: 'BHO nanorod REBCO'
+2026-02-02 14:57:03,212 - INFO - Searching for: 'BHO nanorod REBCO'
+2026-02-02 14:57:03,212 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:57:05,741 - INFO -   [Page 1] Fetched 25 papers, +0 new unique (total unique: 17078, available: 25)
+2026-02-02 14:57:05,741 - INFO -   Query complete: fetched 25 papers, 0 new unique added
+2026-02-02 14:57:05,742 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:57:07,744 - INFO - 
+[Query 56/72] Processing: 'REBCO multilayer pinning centers'
+2026-02-02 14:57:07,744 - INFO - Searching for: 'REBCO multilayer pinning centers'
+2026-02-02 14:57:07,744 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:57:10,728 - INFO -   [Page 1] Fetched 35 papers, +0 new unique (total unique: 17078, available: 35)
+2026-02-02 14:57:10,728 - INFO -   Query complete: fetched 35 papers, 0 new unique added
+2026-02-02 14:57:10,729 - INFO -   Total unique papers so far: 17078
+2026-02-02 14:57:12,731 - INFO - 
+[Query 57/72] Processing: 'GdBCO flux pinning'
+2026-02-02 14:57:12,731 - INFO - Searching for: 'GdBCO flux pinning'
+2026-02-02 14:57:12,731 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:57:16,463 - INFO -   [Page 1] Fetched 100 papers, +4 new unique (total unique: 17082, available: 1523)
+2026-02-02 14:57:23,157 - INFO -   [Page 2] Fetched 100 papers, +8 new unique (total unique: 17090, available: 1523)
+2026-02-02 14:57:29,333 - INFO -   [Page 3] Fetched 100 papers, +1 new unique (total unique: 17091, available: 1523)
+2026-02-02 14:57:35,054 - INFO -   [Page 4] Fetched 100 papers, +11 new unique (total unique: 17102, available: 1523)
+2026-02-02 14:57:40,876 - INFO -   [Page 5] Fetched 100 papers, +16 new unique (total unique: 17118, available: 1523)
+2026-02-02 14:57:46,080 - INFO -   [Page 6] Fetched 100 papers, +38 new unique (total unique: 17156, available: 1523)
+2026-02-02 14:57:51,126 - INFO -   [Page 7] Fetched 100 papers, +48 new unique (total unique: 17204, available: 1523)
+2026-02-02 14:57:55,954 - INFO -   [Page 8] Fetched 100 papers, +51 new unique (total unique: 17255, available: 1523)
+2026-02-02 14:58:01,057 - INFO -   [Page 9] Fetched 100 papers, +50 new unique (total unique: 17305, available: 1523)
+2026-02-02 14:58:06,307 - INFO -   [Page 10] Fetched 100 papers, +65 new unique (total unique: 17370, available: 1523)
+2026-02-02 14:58:06,307 - INFO -   Query complete: fetched 1000 papers, 292 new unique added
+2026-02-02 14:58:06,308 - INFO -   Total unique papers so far: 17370
+2026-02-02 14:58:08,314 - INFO - 
+[Query 58/72] Processing: 'SmBCO multilayer films'
+2026-02-02 14:58:08,314 - INFO - Searching for: 'SmBCO multilayer films'
+2026-02-02 14:58:08,314 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:58:11,348 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17370, available: 5491)
+2026-02-02 14:58:16,991 - INFO -   [Page 2] Fetched 100 papers, +1 new unique (total unique: 17371, available: 5491)
+2026-02-02 14:58:22,967 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 17371, available: 5491)
+2026-02-02 14:58:28,006 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 17371, available: 5491)
+2026-02-02 14:58:33,115 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 17371, available: 5491)
+2026-02-02 14:58:38,320 - INFO -   [Page 6] Fetched 100 papers, +1 new unique (total unique: 17372, available: 5491)
+2026-02-02 14:58:43,536 - INFO -   [Page 7] Fetched 100 papers, +1 new unique (total unique: 17373, available: 5491)
+2026-02-02 14:58:48,603 - INFO -   [Page 8] Fetched 100 papers, +1 new unique (total unique: 17374, available: 5491)
+2026-02-02 14:58:53,348 - INFO -   [Page 9] Fetched 100 papers, +1 new unique (total unique: 17375, available: 5491)
+2026-02-02 14:58:58,276 - INFO -   [Page 10] Fetched 100 papers, +0 new unique (total unique: 17375, available: 5491)
+2026-02-02 14:58:58,276 - INFO -   Query complete: fetched 1000 papers, 5 new unique added
+2026-02-02 14:58:58,278 - INFO -   Total unique papers so far: 17375
+2026-02-02 14:59:00,281 - INFO - 
+[Query 59/72] Processing: 'REBCO pinning force density'
+2026-02-02 14:59:00,281 - INFO - Searching for: 'REBCO pinning force density'
+2026-02-02 14:59:00,282 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:59:03,305 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17375, available: 413)
+2026-02-02 14:59:07,687 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 17375, available: 413)
+2026-02-02 14:59:12,095 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 17375, available: 413)
+2026-02-02 14:59:16,582 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 17375, available: 413)
+2026-02-02 14:59:20,533 - INFO -   [Page 5] Fetched 13 papers, +0 new unique (total unique: 17375, available: 413)
+2026-02-02 14:59:20,533 - INFO -   Query complete: fetched 413 papers, 0 new unique added
+2026-02-02 14:59:20,536 - INFO -   Total unique papers so far: 17375
+2026-02-02 14:59:22,543 - INFO - 
+[Query 60/72] Processing: 'EuBCO artificial pinning'
+2026-02-02 14:59:22,543 - INFO - Searching for: 'EuBCO artificial pinning'
+2026-02-02 14:59:22,544 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 14:59:25,391 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:30,513 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:35,490 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:40,188 - INFO -   [Page 4] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:46,030 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:51,928 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 14:59:58,148 - INFO -   [Page 7] Fetched 100 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 15:00:03,878 - INFO -   [Page 8] Fetched 45 papers, +0 new unique (total unique: 17375, available: 745)
+2026-02-02 15:00:03,878 - INFO -   Query complete: fetched 745 papers, 0 new unique added
+2026-02-02 15:00:03,880 - INFO -   Total unique papers so far: 17375
+2026-02-02 15:00:05,881 - INFO - 
+[Query 61/72] Processing: 'REBCO vortex glass transition'
+2026-02-02 15:00:05,881 - INFO - Searching for: 'REBCO vortex glass transition'
+2026-02-02 15:00:05,882 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:00:09,080 - INFO -   [Page 1] Fetched 100 papers, +1 new unique (total unique: 17376, available: 184)
+2026-02-02 15:00:14,818 - INFO -   [Page 2] Fetched 84 papers, +0 new unique (total unique: 17376, available: 184)
+2026-02-02 15:00:14,818 - INFO -   Query complete: fetched 184 papers, 1 new unique added
+2026-02-02 15:00:14,820 - INFO -   Total unique papers so far: 17376
+2026-02-02 15:00:16,834 - INFO - 
+[Query 62/72] Processing: 'YBCO flux pinning scaling'
+2026-02-02 15:00:16,834 - INFO - Searching for: 'YBCO flux pinning scaling'
+2026-02-02 15:00:16,835 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:00:20,047 - INFO -   [Page 1] Fetched 100 papers, +1 new unique (total unique: 17377, available: 323)
+2026-02-02 15:00:25,197 - INFO -   [Page 2] Fetched 100 papers, +5 new unique (total unique: 17382, available: 323)
+2026-02-02 15:00:30,772 - INFO -   [Page 3] Fetched 100 papers, +11 new unique (total unique: 17393, available: 323)
+2026-02-02 15:00:35,644 - INFO -   [Page 4] Fetched 23 papers, +9 new unique (total unique: 17402, available: 323)
+2026-02-02 15:00:35,645 - INFO -   Query complete: fetched 323 papers, 26 new unique added
+2026-02-02 15:00:35,646 - INFO -   Total unique papers so far: 17402
+2026-02-02 15:00:37,648 - INFO - 
+[Query 63/72] Processing: 'BZO nanoparticle REBCO'
+2026-02-02 15:00:37,648 - INFO - Searching for: 'BZO nanoparticle REBCO'
+2026-02-02 15:00:37,648 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:00:40,236 - INFO -   [Page 1] Fetched 27 papers, +0 new unique (total unique: 17402, available: 27)
+2026-02-02 15:00:40,236 - INFO -   Query complete: fetched 27 papers, 0 new unique added
+2026-02-02 15:00:40,238 - INFO -   Total unique papers so far: 17402
+2026-02-02 15:00:42,244 - INFO - 
+[Query 64/72] Processing: 'SmBCO coated conductor Jc'
+2026-02-02 15:00:42,244 - INFO - Searching for: 'SmBCO coated conductor Jc'
+2026-02-02 15:00:42,244 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:00:45,994 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17402, available: 123)
+2026-02-02 15:00:50,443 - INFO -   [Page 2] Fetched 23 papers, +0 new unique (total unique: 17402, available: 123)
+2026-02-02 15:00:50,443 - INFO -   Query complete: fetched 123 papers, 0 new unique added
+2026-02-02 15:00:50,444 - INFO -   Total unique papers so far: 17402
+2026-02-02 15:00:52,449 - INFO - 
+[Query 65/72] Processing: 'EuBCO multilayer films'
+2026-02-02 15:00:52,449 - INFO - Searching for: 'EuBCO multilayer films'
+2026-02-02 15:00:52,449 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:00:56,658 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 17402, available: 5470)
+2026-02-02 15:01:03,112 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 17402, available: 5470)
+2026-02-02 15:01:09,114 - INFO -   [Page 3] Fetched 100 papers, +0 new unique (total unique: 17402, available: 5470)
+2026-02-02 15:01:15,314 - INFO -   [Page 4] Fetched 100 papers, +1 new unique (total unique: 17403, available: 5470)
+2026-02-02 15:01:20,288 - INFO -   [Page 5] Fetched 100 papers, +0 new unique (total unique: 17403, available: 5470)
+2026-02-02 15:01:25,525 - INFO -   [Page 6] Fetched 100 papers, +0 new unique (total unique: 17403, available: 5470)
+2026-02-02 15:01:30,986 - INFO -   [Page 7] Fetched 100 papers, +2 new unique (total unique: 17405, available: 5470)
+2026-02-02 15:01:35,379 - INFO -   [Page 8] Fetched 100 papers, +0 new unique (total unique: 17405, available: 5470)
+2026-02-02 15:01:40,329 - INFO -   [Page 9] Fetched 100 papers, +1 new unique (total unique: 17406, available: 5470)
+2026-02-02 15:01:45,115 - INFO -   [Page 10] Fetched 100 papers, +2 new unique (total unique: 17408, available: 5470)
+2026-02-02 15:01:45,116 - INFO -   Query complete: fetched 1000 papers, 6 new unique added
+2026-02-02 15:01:45,117 - INFO -   Total unique papers so far: 17408
+2026-02-02 15:01:47,128 - INFO - 
+[Query 66/72] Processing: 'REBCO vortex matter'
+2026-02-02 15:01:47,128 - INFO - Searching for: 'REBCO vortex matter'
+2026-02-02 15:01:47,128 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:01:50,215 - INFO -   [Page 1] Fetched 100 papers, +52 new unique (total unique: 17460, available: 1105)
+2026-02-02 15:01:55,095 - INFO -   [Page 2] Fetched 100 papers, +59 new unique (total unique: 17519, available: 1105)
+2026-02-02 15:02:00,354 - INFO -   [Page 3] Fetched 100 papers, +76 new unique (total unique: 17595, available: 1105)
+2026-02-02 15:02:05,120 - INFO -   [Page 4] Fetched 100 papers, +70 new unique (total unique: 17665, available: 1105)
+2026-02-02 15:02:09,777 - INFO -   [Page 5] Fetched 100 papers, +68 new unique (total unique: 17733, available: 1105)
+2026-02-02 15:02:14,403 - INFO -   [Page 6] Fetched 100 papers, +74 new unique (total unique: 17807, available: 1105)
+2026-02-02 15:02:18,466 - INFO -   [Page 7] Fetched 100 papers, +68 new unique (total unique: 17875, available: 1105)
+2026-02-02 15:02:24,697 - INFO -   [Page 8] Fetched 100 papers, +76 new unique (total unique: 17951, available: 1105)
+2026-02-02 15:02:29,786 - INFO -   [Page 9] Fetched 100 papers, +78 new unique (total unique: 18029, available: 1105)
+2026-02-02 15:02:34,776 - INFO -   [Page 10] Fetched 100 papers, +72 new unique (total unique: 18101, available: 1105)
+2026-02-02 15:02:34,776 - INFO -   Query complete: fetched 1000 papers, 693 new unique added
+2026-02-02 15:02:34,780 - INFO -   Total unique papers so far: 18101
+2026-02-02 15:02:36,791 - INFO - 
+[Query 67/72] Processing: 'GdBCO coated conductor anisotropy'
+2026-02-02 15:02:36,791 - INFO - Searching for: 'GdBCO coated conductor anisotropy'
+2026-02-02 15:02:36,792 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:02:38,675 - INFO -   [Page 1] Fetched 60 papers, +0 new unique (total unique: 18101, available: 60)
+2026-02-02 15:02:38,675 - INFO -   Query complete: fetched 60 papers, 0 new unique added
+2026-02-02 15:02:38,677 - INFO -   Total unique papers so far: 18101
+2026-02-02 15:02:40,685 - INFO - 
+[Query 68/72] Processing: 'REBCO pinning center morphology'
+2026-02-02 15:02:40,685 - INFO - Searching for: 'REBCO pinning center morphology'
+2026-02-02 15:02:40,685 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:02:43,445 - INFO -   [Page 1] Fetched 83 papers, +28 new unique (total unique: 18129, available: 83)
+2026-02-02 15:02:43,445 - INFO -   Query complete: fetched 83 papers, 28 new unique added
+2026-02-02 15:02:43,446 - INFO -   Total unique papers so far: 18129
+2026-02-02 15:02:45,452 - INFO - 
+[Query 69/72] Processing: 'SmBCO multilayer pinning'
+2026-02-02 15:02:45,452 - INFO - Searching for: 'SmBCO multilayer pinning'
+2026-02-02 15:02:45,452 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:02:48,268 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 18129, available: 291)
+2026-02-02 15:02:52,870 - INFO -   [Page 2] Fetched 100 papers, +0 new unique (total unique: 18129, available: 291)
+2026-02-02 15:02:57,048 - INFO -   [Page 3] Fetched 91 papers, +0 new unique (total unique: 18129, available: 291)
+2026-02-02 15:02:57,048 - INFO -   Query complete: fetched 291 papers, 0 new unique added
+2026-02-02 15:02:57,049 - INFO -   Total unique papers so far: 18129
+2026-02-02 15:02:59,052 - INFO - 
+[Query 70/72] Processing: 'REBCO vortex pinning crossover'
+2026-02-02 15:02:59,052 - INFO - Searching for: 'REBCO vortex pinning crossover'
+2026-02-02 15:02:59,052 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:03:00,743 - INFO -   [Page 1] Fetched 100 papers, +2 new unique (total unique: 18131, available: 103)
+2026-02-02 15:03:04,756 - INFO -   [Page 2] Fetched 3 papers, +0 new unique (total unique: 18131, available: 103)
+2026-02-02 15:03:04,756 - INFO -   Query complete: fetched 103 papers, 2 new unique added
+2026-02-02 15:03:04,758 - INFO -   Total unique papers so far: 18131
+2026-02-02 15:03:06,764 - INFO - 
+[Query 71/72] Processing: 'EuBCO coated conductor Jc'
+2026-02-02 15:03:06,764 - INFO - Searching for: 'EuBCO coated conductor Jc'
+2026-02-02 15:03:06,765 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:03:08,740 - INFO -   [Page 1] Fetched 100 papers, +0 new unique (total unique: 18131, available: 117)
+2026-02-02 15:03:12,240 - INFO -   [Page 2] Fetched 17 papers, +0 new unique (total unique: 18131, available: 117)
+2026-02-02 15:03:12,240 - INFO -   Query complete: fetched 117 papers, 0 new unique added
+2026-02-02 15:03:12,241 - INFO -   Total unique papers so far: 18131
+2026-02-02 15:03:14,256 - INFO - 
+[Query 72/72] Processing: 'BHO nanoparticle REBCO'
+2026-02-02 15:03:14,256 - INFO - Searching for: 'BHO nanoparticle REBCO'
+2026-02-02 15:03:14,256 - INFO -   Max papers: 1000 (100 per request)
+2026-02-02 15:03:15,557 - INFO -   [Page 1] Fetched 16 papers, +0 new unique (total unique: 18131, available: 16)
+2026-02-02 15:03:15,557 - INFO -   Query complete: fetched 16 papers, 0 new unique added
+2026-02-02 15:03:15,559 - INFO -   Total unique papers so far: 18131
+2026-02-02 15:03:17,559 - INFO - 
+Crawl complete: 18131 unique papers saved to D:\Desktop\Github\semantic_search\results\REBCO_pinning.jsonl
